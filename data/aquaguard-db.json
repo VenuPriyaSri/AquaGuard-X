@@ -1,0 +1,3892 @@
+{
+  "ponds": [
+    {
+      "id": "POND-001",
+      "name": "Pond A1 — East Block",
+      "areaAcres": 2.5,
+      "shrimpSeedCount": 250000,
+      "stockingDate": "2026-11-05",
+      "sensorNodeId": "AQX-NODE-P01",
+      "sensorConnected": true,
+      "lastCommunication": "2026-12-17T15:16:12.026Z",
+      "currentSensor": {
+        "timestamp": "2026-12-17T15:16:12.026Z",
+        "do": 6.2,
+        "temperature": 28.9,
+        "ph": 8,
+        "salinity": 18.5,
+        "turbidity": 31
+      },
+      "sensorHistory": [
+        {
+          "timestamp": "2026-11-17T15:16:12.026Z",
+          "do": 5.9,
+          "temperature": 28.2,
+          "ph": 7.91,
+          "salinity": 18.9,
+          "turbidity": 33
+        },
+        {
+          "timestamp": "2026-11-17T21:16:12.026Z",
+          "do": 6.4,
+          "temperature": 29.3,
+          "ph": 8.05,
+          "salinity": 18.9,
+          "turbidity": 35
+        },
+        {
+          "timestamp": "2026-11-18T03:16:12.026Z",
+          "do": 7,
+          "temperature": 30.4,
+          "ph": 8.19,
+          "salinity": 18.9,
+          "turbidity": 37
+        },
+        {
+          "timestamp": "2026-11-18T09:16:12.026Z",
+          "do": 6.4,
+          "temperature": 29.3,
+          "ph": 8.05,
+          "salinity": 18.9,
+          "turbidity": 35
+        },
+        {
+          "timestamp": "2026-11-18T15:16:12.026Z",
+          "do": 5.9,
+          "temperature": 28.1,
+          "ph": 7.9,
+          "salinity": 18.8,
+          "turbidity": 32
+        },
+        {
+          "timestamp": "2026-11-18T21:16:12.026Z",
+          "do": 6.4,
+          "temperature": 29.2,
+          "ph": 8.04,
+          "salinity": 18.8,
+          "turbidity": 34
+        },
+        {
+          "timestamp": "2026-11-19T03:16:12.026Z",
+          "do": 7,
+          "temperature": 30.3,
+          "ph": 8.18,
+          "salinity": 18.8,
+          "turbidity": 36
+        },
+        {
+          "timestamp": "2026-11-19T09:16:12.026Z",
+          "do": 6.4,
+          "temperature": 29.2,
+          "ph": 8.04,
+          "salinity": 18.8,
+          "turbidity": 34
+        },
+        {
+          "timestamp": "2026-11-19T15:16:12.026Z",
+          "do": 5.8,
+          "temperature": 28,
+          "ph": 7.88,
+          "salinity": 18.7,
+          "turbidity": 31
+        },
+        {
+          "timestamp": "2026-11-19T21:16:12.026Z",
+          "do": 6.3,
+          "temperature": 29.1,
+          "ph": 8.02,
+          "salinity": 18.7,
+          "turbidity": 33
+        },
+        {
+          "timestamp": "2026-11-20T03:16:12.026Z",
+          "do": 6.9,
+          "temperature": 30.2,
+          "ph": 8.16,
+          "salinity": 18.7,
+          "turbidity": 35
+        },
+        {
+          "timestamp": "2026-11-20T09:16:12.026Z",
+          "do": 6.3,
+          "temperature": 29.1,
+          "ph": 8.02,
+          "salinity": 18.7,
+          "turbidity": 33
+        },
+        {
+          "timestamp": "2026-11-20T15:16:12.026Z",
+          "do": 5.7,
+          "temperature": 27.8,
+          "ph": 7.86,
+          "salinity": 18.5,
+          "turbidity": 29
+        },
+        {
+          "timestamp": "2026-11-20T21:16:12.026Z",
+          "do": 6.2,
+          "temperature": 28.9,
+          "ph": 8,
+          "salinity": 18.5,
+          "turbidity": 31
+        },
+        {
+          "timestamp": "2026-11-21T03:16:12.026Z",
+          "do": 6.8,
+          "temperature": 30,
+          "ph": 8.14,
+          "salinity": 18.5,
+          "turbidity": 33
+        },
+        {
+          "timestamp": "2026-11-21T09:16:12.026Z",
+          "do": 6.2,
+          "temperature": 28.9,
+          "ph": 8,
+          "salinity": 18.5,
+          "turbidity": 31
+        },
+        {
+          "timestamp": "2026-11-21T15:16:12.026Z",
+          "do": 5.5,
+          "temperature": 27.6,
+          "ph": 7.84,
+          "salinity": 18.3,
+          "turbidity": 27
+        },
+        {
+          "timestamp": "2026-11-21T21:16:12.026Z",
+          "do": 6.1,
+          "temperature": 28.7,
+          "ph": 7.98,
+          "salinity": 18.3,
+          "turbidity": 29
+        },
+        {
+          "timestamp": "2026-11-22T03:16:12.026Z",
+          "do": 6.6,
+          "temperature": 29.8,
+          "ph": 8.12,
+          "salinity": 18.3,
+          "turbidity": 31
+        },
+        {
+          "timestamp": "2026-11-22T09:16:12.026Z",
+          "do": 6.1,
+          "temperature": 28.7,
+          "ph": 7.98,
+          "salinity": 18.3,
+          "turbidity": 29
+        },
+        {
+          "timestamp": "2026-11-22T15:16:12.026Z",
+          "do": 5.5,
+          "temperature": 27.5,
+          "ph": 7.82,
+          "salinity": 18.2,
+          "turbidity": 26
+        },
+        {
+          "timestamp": "2026-11-22T21:16:12.026Z",
+          "do": 6,
+          "temperature": 28.6,
+          "ph": 7.96,
+          "salinity": 18.2,
+          "turbidity": 28
+        },
+        {
+          "timestamp": "2026-11-23T03:16:12.026Z",
+          "do": 6.6,
+          "temperature": 29.7,
+          "ph": 8.1,
+          "salinity": 18.2,
+          "turbidity": 30
+        },
+        {
+          "timestamp": "2026-11-23T09:16:12.026Z",
+          "do": 6,
+          "temperature": 28.6,
+          "ph": 7.96,
+          "salinity": 18.2,
+          "turbidity": 28
+        },
+        {
+          "timestamp": "2026-11-23T15:16:12.026Z",
+          "do": 5.4,
+          "temperature": 27.4,
+          "ph": 7.81,
+          "salinity": 18.1,
+          "turbidity": 25
+        },
+        {
+          "timestamp": "2026-11-23T21:16:12.026Z",
+          "do": 6,
+          "temperature": 28.5,
+          "ph": 7.95,
+          "salinity": 18.1,
+          "turbidity": 27
+        },
+        {
+          "timestamp": "2026-11-24T03:16:12.026Z",
+          "do": 6.5,
+          "temperature": 29.6,
+          "ph": 8.09,
+          "salinity": 18.1,
+          "turbidity": 29
+        },
+        {
+          "timestamp": "2026-11-24T09:16:12.026Z",
+          "do": 6,
+          "temperature": 28.5,
+          "ph": 7.95,
+          "salinity": 18.1,
+          "turbidity": 27
+        },
+        {
+          "timestamp": "2026-11-24T15:16:12.026Z",
+          "do": 5.4,
+          "temperature": 27.4,
+          "ph": 7.81,
+          "salinity": 18.1,
+          "turbidity": 25
+        },
+        {
+          "timestamp": "2026-11-24T21:16:12.026Z",
+          "do": 6,
+          "temperature": 28.5,
+          "ph": 7.95,
+          "salinity": 18.1,
+          "turbidity": 27
+        },
+        {
+          "timestamp": "2026-11-25T03:16:12.026Z",
+          "do": 6.5,
+          "temperature": 29.6,
+          "ph": 8.09,
+          "salinity": 18.1,
+          "turbidity": 29
+        },
+        {
+          "timestamp": "2026-11-25T09:16:12.026Z",
+          "do": 6,
+          "temperature": 28.5,
+          "ph": 7.95,
+          "salinity": 18.1,
+          "turbidity": 27
+        },
+        {
+          "timestamp": "2026-11-25T15:16:12.026Z",
+          "do": 5.5,
+          "temperature": 27.5,
+          "ph": 7.82,
+          "salinity": 18.2,
+          "turbidity": 26
+        },
+        {
+          "timestamp": "2026-11-25T21:16:12.026Z",
+          "do": 6,
+          "temperature": 28.6,
+          "ph": 7.96,
+          "salinity": 18.2,
+          "turbidity": 28
+        },
+        {
+          "timestamp": "2026-11-26T03:16:12.026Z",
+          "do": 6.6,
+          "temperature": 29.7,
+          "ph": 8.1,
+          "salinity": 18.2,
+          "turbidity": 30
+        },
+        {
+          "timestamp": "2026-11-26T09:16:12.026Z",
+          "do": 6,
+          "temperature": 28.6,
+          "ph": 7.96,
+          "salinity": 18.2,
+          "turbidity": 28
+        },
+        {
+          "timestamp": "2026-11-26T15:16:12.026Z",
+          "do": 5.5,
+          "temperature": 27.6,
+          "ph": 7.84,
+          "salinity": 18.3,
+          "turbidity": 27
+        },
+        {
+          "timestamp": "2026-11-26T21:16:12.026Z",
+          "do": 6.1,
+          "temperature": 28.7,
+          "ph": 7.98,
+          "salinity": 18.3,
+          "turbidity": 29
+        },
+        {
+          "timestamp": "2026-11-27T03:16:12.026Z",
+          "do": 6.6,
+          "temperature": 29.8,
+          "ph": 8.12,
+          "salinity": 18.3,
+          "turbidity": 31
+        },
+        {
+          "timestamp": "2026-11-27T09:16:12.026Z",
+          "do": 6.1,
+          "temperature": 28.7,
+          "ph": 7.98,
+          "salinity": 18.3,
+          "turbidity": 29
+        },
+        {
+          "timestamp": "2026-11-27T15:16:12.026Z",
+          "do": 5.6,
+          "temperature": 27.8,
+          "ph": 7.86,
+          "salinity": 18.5,
+          "turbidity": 29
+        },
+        {
+          "timestamp": "2026-11-27T21:16:12.026Z",
+          "do": 6.2,
+          "temperature": 28.9,
+          "ph": 8,
+          "salinity": 18.5,
+          "turbidity": 31
+        },
+        {
+          "timestamp": "2026-11-28T03:16:12.026Z",
+          "do": 6.7,
+          "temperature": 30,
+          "ph": 8.14,
+          "salinity": 18.5,
+          "turbidity": 33
+        },
+        {
+          "timestamp": "2026-11-28T09:16:12.026Z",
+          "do": 6.2,
+          "temperature": 28.9,
+          "ph": 8,
+          "salinity": 18.5,
+          "turbidity": 31
+        },
+        {
+          "timestamp": "2026-11-28T15:16:12.026Z",
+          "do": 5.8,
+          "temperature": 28,
+          "ph": 7.88,
+          "salinity": 18.7,
+          "turbidity": 31
+        },
+        {
+          "timestamp": "2026-11-28T21:16:12.026Z",
+          "do": 6.3,
+          "temperature": 29.1,
+          "ph": 8.02,
+          "salinity": 18.7,
+          "turbidity": 33
+        },
+        {
+          "timestamp": "2026-11-29T03:16:12.026Z",
+          "do": 6.9,
+          "temperature": 30.2,
+          "ph": 8.16,
+          "salinity": 18.7,
+          "turbidity": 35
+        },
+        {
+          "timestamp": "2026-11-29T09:16:12.026Z",
+          "do": 6.3,
+          "temperature": 29.1,
+          "ph": 8.02,
+          "salinity": 18.7,
+          "turbidity": 33
+        },
+        {
+          "timestamp": "2026-11-29T15:16:12.026Z",
+          "do": 5.8,
+          "temperature": 28.1,
+          "ph": 7.9,
+          "salinity": 18.8,
+          "turbidity": 32
+        },
+        {
+          "timestamp": "2026-11-29T21:16:12.026Z",
+          "do": 6.4,
+          "temperature": 29.2,
+          "ph": 8.04,
+          "salinity": 18.8,
+          "turbidity": 34
+        },
+        {
+          "timestamp": "2026-11-30T03:16:12.026Z",
+          "do": 6.9,
+          "temperature": 30.3,
+          "ph": 8.18,
+          "salinity": 18.8,
+          "turbidity": 36
+        },
+        {
+          "timestamp": "2026-11-30T09:16:12.026Z",
+          "do": 6.4,
+          "temperature": 29.2,
+          "ph": 8.04,
+          "salinity": 18.8,
+          "turbidity": 34
+        },
+        {
+          "timestamp": "2026-11-30T15:16:12.026Z",
+          "do": 5.9,
+          "temperature": 28.2,
+          "ph": 7.91,
+          "salinity": 18.9,
+          "turbidity": 33
+        },
+        {
+          "timestamp": "2026-11-30T21:16:12.026Z",
+          "do": 6.4,
+          "temperature": 29.3,
+          "ph": 8.05,
+          "salinity": 18.9,
+          "turbidity": 35
+        },
+        {
+          "timestamp": "2026-12-01T03:16:12.026Z",
+          "do": 7,
+          "temperature": 30.4,
+          "ph": 8.19,
+          "salinity": 18.9,
+          "turbidity": 37
+        },
+        {
+          "timestamp": "2026-12-01T09:16:12.026Z",
+          "do": 6.4,
+          "temperature": 29.3,
+          "ph": 8.05,
+          "salinity": 18.9,
+          "turbidity": 35
+        },
+        {
+          "timestamp": "2026-12-01T15:16:12.026Z",
+          "do": 5.9,
+          "temperature": 28.2,
+          "ph": 7.91,
+          "salinity": 18.9,
+          "turbidity": 33
+        },
+        {
+          "timestamp": "2026-12-01T21:16:12.026Z",
+          "do": 6.4,
+          "temperature": 29.3,
+          "ph": 8.05,
+          "salinity": 18.9,
+          "turbidity": 35
+        },
+        {
+          "timestamp": "2026-12-02T03:16:12.026Z",
+          "do": 7,
+          "temperature": 30.4,
+          "ph": 8.19,
+          "salinity": 18.9,
+          "turbidity": 37
+        },
+        {
+          "timestamp": "2026-12-02T09:16:12.026Z",
+          "do": 6.4,
+          "temperature": 29.3,
+          "ph": 8.05,
+          "salinity": 18.9,
+          "turbidity": 35
+        },
+        {
+          "timestamp": "2026-12-02T15:16:12.026Z",
+          "do": 5.8,
+          "temperature": 28.1,
+          "ph": 7.9,
+          "salinity": 18.8,
+          "turbidity": 32
+        },
+        {
+          "timestamp": "2026-12-02T21:16:12.026Z",
+          "do": 6.4,
+          "temperature": 29.2,
+          "ph": 8.04,
+          "salinity": 18.8,
+          "turbidity": 34
+        },
+        {
+          "timestamp": "2026-12-03T03:16:12.026Z",
+          "do": 6.9,
+          "temperature": 30.3,
+          "ph": 8.18,
+          "salinity": 18.8,
+          "turbidity": 36
+        },
+        {
+          "timestamp": "2026-12-03T09:16:12.026Z",
+          "do": 6.4,
+          "temperature": 29.2,
+          "ph": 8.04,
+          "salinity": 18.8,
+          "turbidity": 34
+        },
+        {
+          "timestamp": "2026-12-03T15:16:12.026Z",
+          "do": 5.8,
+          "temperature": 28,
+          "ph": 7.88,
+          "salinity": 18.7,
+          "turbidity": 31
+        },
+        {
+          "timestamp": "2026-12-03T21:16:12.026Z",
+          "do": 6.3,
+          "temperature": 29.1,
+          "ph": 8.02,
+          "salinity": 18.7,
+          "turbidity": 33
+        },
+        {
+          "timestamp": "2026-12-04T03:16:12.026Z",
+          "do": 6.9,
+          "temperature": 30.2,
+          "ph": 8.16,
+          "salinity": 18.7,
+          "turbidity": 35
+        },
+        {
+          "timestamp": "2026-12-04T09:16:12.026Z",
+          "do": 6.3,
+          "temperature": 29.1,
+          "ph": 8.02,
+          "salinity": 18.7,
+          "turbidity": 33
+        },
+        {
+          "timestamp": "2026-12-04T15:16:12.026Z",
+          "do": 5.7,
+          "temperature": 27.8,
+          "ph": 7.86,
+          "salinity": 18.5,
+          "turbidity": 29
+        },
+        {
+          "timestamp": "2026-12-04T21:16:12.026Z",
+          "do": 6.2,
+          "temperature": 28.9,
+          "ph": 8,
+          "salinity": 18.5,
+          "turbidity": 31
+        },
+        {
+          "timestamp": "2026-12-05T03:16:12.026Z",
+          "do": 6.8,
+          "temperature": 30,
+          "ph": 8.14,
+          "salinity": 18.5,
+          "turbidity": 33
+        },
+        {
+          "timestamp": "2026-12-05T09:16:12.026Z",
+          "do": 6.2,
+          "temperature": 28.9,
+          "ph": 8,
+          "salinity": 18.5,
+          "turbidity": 31
+        },
+        {
+          "timestamp": "2026-12-05T15:16:12.026Z",
+          "do": 5.5,
+          "temperature": 27.6,
+          "ph": 7.84,
+          "salinity": 18.3,
+          "turbidity": 27
+        },
+        {
+          "timestamp": "2026-12-05T21:16:12.026Z",
+          "do": 6.1,
+          "temperature": 28.7,
+          "ph": 7.98,
+          "salinity": 18.3,
+          "turbidity": 29
+        },
+        {
+          "timestamp": "2026-12-06T03:16:12.026Z",
+          "do": 6.6,
+          "temperature": 29.8,
+          "ph": 8.12,
+          "salinity": 18.3,
+          "turbidity": 31
+        },
+        {
+          "timestamp": "2026-12-06T09:16:12.026Z",
+          "do": 6.1,
+          "temperature": 28.7,
+          "ph": 7.98,
+          "salinity": 18.3,
+          "turbidity": 29
+        },
+        {
+          "timestamp": "2026-12-06T15:16:12.026Z",
+          "do": 5.5,
+          "temperature": 27.5,
+          "ph": 7.82,
+          "salinity": 18.2,
+          "turbidity": 26
+        },
+        {
+          "timestamp": "2026-12-06T21:16:12.026Z",
+          "do": 6,
+          "temperature": 28.6,
+          "ph": 7.96,
+          "salinity": 18.2,
+          "turbidity": 28
+        },
+        {
+          "timestamp": "2026-12-07T03:16:12.026Z",
+          "do": 6.6,
+          "temperature": 29.7,
+          "ph": 8.1,
+          "salinity": 18.2,
+          "turbidity": 30
+        },
+        {
+          "timestamp": "2026-12-07T09:16:12.026Z",
+          "do": 6,
+          "temperature": 28.6,
+          "ph": 7.96,
+          "salinity": 18.2,
+          "turbidity": 28
+        },
+        {
+          "timestamp": "2026-12-07T15:16:12.026Z",
+          "do": 5.4,
+          "temperature": 27.4,
+          "ph": 7.81,
+          "salinity": 18.1,
+          "turbidity": 25
+        },
+        {
+          "timestamp": "2026-12-07T21:16:12.026Z",
+          "do": 6,
+          "temperature": 28.5,
+          "ph": 7.95,
+          "salinity": 18.1,
+          "turbidity": 27
+        },
+        {
+          "timestamp": "2026-12-08T03:16:12.026Z",
+          "do": 6.5,
+          "temperature": 29.6,
+          "ph": 8.09,
+          "salinity": 18.1,
+          "turbidity": 29
+        },
+        {
+          "timestamp": "2026-12-08T09:16:12.026Z",
+          "do": 6,
+          "temperature": 28.5,
+          "ph": 7.95,
+          "salinity": 18.1,
+          "turbidity": 27
+        },
+        {
+          "timestamp": "2026-12-08T15:16:12.026Z",
+          "do": 5.4,
+          "temperature": 27.4,
+          "ph": 7.81,
+          "salinity": 18.1,
+          "turbidity": 25
+        },
+        {
+          "timestamp": "2026-12-08T21:16:12.026Z",
+          "do": 6,
+          "temperature": 28.5,
+          "ph": 7.95,
+          "salinity": 18.1,
+          "turbidity": 27
+        },
+        {
+          "timestamp": "2026-12-09T03:16:12.026Z",
+          "do": 6.5,
+          "temperature": 29.6,
+          "ph": 8.09,
+          "salinity": 18.1,
+          "turbidity": 29
+        },
+        {
+          "timestamp": "2026-12-09T09:16:12.026Z",
+          "do": 6,
+          "temperature": 28.5,
+          "ph": 7.95,
+          "salinity": 18.1,
+          "turbidity": 27
+        },
+        {
+          "timestamp": "2026-12-09T15:16:12.026Z",
+          "do": 5.5,
+          "temperature": 27.5,
+          "ph": 7.82,
+          "salinity": 18.2,
+          "turbidity": 26
+        },
+        {
+          "timestamp": "2026-12-09T21:16:12.026Z",
+          "do": 6,
+          "temperature": 28.6,
+          "ph": 7.96,
+          "salinity": 18.2,
+          "turbidity": 28
+        },
+        {
+          "timestamp": "2026-12-10T03:16:12.026Z",
+          "do": 6.6,
+          "temperature": 29.7,
+          "ph": 8.1,
+          "salinity": 18.2,
+          "turbidity": 30
+        },
+        {
+          "timestamp": "2026-12-10T09:16:12.026Z",
+          "do": 6,
+          "temperature": 28.6,
+          "ph": 7.96,
+          "salinity": 18.2,
+          "turbidity": 28
+        },
+        {
+          "timestamp": "2026-12-10T15:16:12.026Z",
+          "do": 5.5,
+          "temperature": 27.6,
+          "ph": 7.84,
+          "salinity": 18.3,
+          "turbidity": 27
+        },
+        {
+          "timestamp": "2026-12-10T21:16:12.026Z",
+          "do": 6.1,
+          "temperature": 28.7,
+          "ph": 7.98,
+          "salinity": 18.3,
+          "turbidity": 29
+        },
+        {
+          "timestamp": "2026-12-11T03:16:12.026Z",
+          "do": 6.6,
+          "temperature": 29.8,
+          "ph": 8.12,
+          "salinity": 18.3,
+          "turbidity": 31
+        },
+        {
+          "timestamp": "2026-12-11T09:16:12.026Z",
+          "do": 6.1,
+          "temperature": 28.7,
+          "ph": 7.98,
+          "salinity": 18.3,
+          "turbidity": 29
+        },
+        {
+          "timestamp": "2026-12-11T15:16:12.026Z",
+          "do": 5.6,
+          "temperature": 27.8,
+          "ph": 7.86,
+          "salinity": 18.5,
+          "turbidity": 29
+        },
+        {
+          "timestamp": "2026-12-11T21:16:12.026Z",
+          "do": 6.2,
+          "temperature": 28.9,
+          "ph": 8,
+          "salinity": 18.5,
+          "turbidity": 31
+        },
+        {
+          "timestamp": "2026-12-12T03:16:12.026Z",
+          "do": 6.7,
+          "temperature": 30,
+          "ph": 8.14,
+          "salinity": 18.5,
+          "turbidity": 33
+        },
+        {
+          "timestamp": "2026-12-12T09:16:12.026Z",
+          "do": 6.2,
+          "temperature": 28.9,
+          "ph": 8,
+          "salinity": 18.5,
+          "turbidity": 31
+        },
+        {
+          "timestamp": "2026-12-12T15:16:12.026Z",
+          "do": 5.8,
+          "temperature": 28,
+          "ph": 7.88,
+          "salinity": 18.7,
+          "turbidity": 31
+        },
+        {
+          "timestamp": "2026-12-12T21:16:12.026Z",
+          "do": 6.3,
+          "temperature": 29.1,
+          "ph": 8.02,
+          "salinity": 18.7,
+          "turbidity": 33
+        },
+        {
+          "timestamp": "2026-12-13T03:16:12.026Z",
+          "do": 6.9,
+          "temperature": 30.2,
+          "ph": 8.16,
+          "salinity": 18.7,
+          "turbidity": 35
+        },
+        {
+          "timestamp": "2026-12-13T09:16:12.026Z",
+          "do": 6.3,
+          "temperature": 29.1,
+          "ph": 8.02,
+          "salinity": 18.7,
+          "turbidity": 33
+        },
+        {
+          "timestamp": "2026-12-13T15:16:12.026Z",
+          "do": 5.8,
+          "temperature": 28.1,
+          "ph": 7.9,
+          "salinity": 18.8,
+          "turbidity": 32
+        },
+        {
+          "timestamp": "2026-12-13T21:16:12.026Z",
+          "do": 6.4,
+          "temperature": 29.2,
+          "ph": 8.04,
+          "salinity": 18.8,
+          "turbidity": 34
+        },
+        {
+          "timestamp": "2026-12-14T03:16:12.026Z",
+          "do": 6.9,
+          "temperature": 30.3,
+          "ph": 8.18,
+          "salinity": 18.8,
+          "turbidity": 36
+        },
+        {
+          "timestamp": "2026-12-14T09:16:12.026Z",
+          "do": 6.4,
+          "temperature": 29.2,
+          "ph": 8.04,
+          "salinity": 18.8,
+          "turbidity": 34
+        },
+        {
+          "timestamp": "2026-12-14T15:16:12.026Z",
+          "do": 5.9,
+          "temperature": 28.2,
+          "ph": 7.91,
+          "salinity": 18.9,
+          "turbidity": 33
+        },
+        {
+          "timestamp": "2026-12-14T21:16:12.026Z",
+          "do": 6.4,
+          "temperature": 29.3,
+          "ph": 8.05,
+          "salinity": 18.9,
+          "turbidity": 35
+        },
+        {
+          "timestamp": "2026-12-15T03:16:12.026Z",
+          "do": 7,
+          "temperature": 30.4,
+          "ph": 8.19,
+          "salinity": 18.9,
+          "turbidity": 37
+        },
+        {
+          "timestamp": "2026-12-15T09:16:12.026Z",
+          "do": 6.4,
+          "temperature": 29.3,
+          "ph": 8.05,
+          "salinity": 18.9,
+          "turbidity": 35
+        },
+        {
+          "timestamp": "2026-12-15T15:16:12.026Z",
+          "do": 5.9,
+          "temperature": 28.2,
+          "ph": 7.91,
+          "salinity": 18.9,
+          "turbidity": 33
+        },
+        {
+          "timestamp": "2026-12-15T21:16:12.026Z",
+          "do": 6.4,
+          "temperature": 29.3,
+          "ph": 8.05,
+          "salinity": 18.9,
+          "turbidity": 35
+        },
+        {
+          "timestamp": "2026-12-16T03:16:12.026Z",
+          "do": 7,
+          "temperature": 30.4,
+          "ph": 8.19,
+          "salinity": 18.9,
+          "turbidity": 37
+        },
+        {
+          "timestamp": "2026-12-16T09:16:12.026Z",
+          "do": 6.4,
+          "temperature": 29.3,
+          "ph": 8.05,
+          "salinity": 18.9,
+          "turbidity": 35
+        },
+        {
+          "timestamp": "2026-12-16T16:16:12.026Z",
+          "do": 6.4,
+          "temperature": 29.2,
+          "ph": 8.04,
+          "salinity": 18.4,
+          "turbidity": 32
+        },
+        {
+          "timestamp": "2026-12-16T17:16:12.026Z",
+          "do": 6.3,
+          "temperature": 29.1,
+          "ph": 8.02,
+          "salinity": 18.4,
+          "turbidity": 30
+        },
+        {
+          "timestamp": "2026-12-16T18:16:12.026Z",
+          "do": 6.2,
+          "temperature": 28.9,
+          "ph": 8,
+          "salinity": 18.5,
+          "turbidity": 29
+        },
+        {
+          "timestamp": "2026-12-16T19:16:12.026Z",
+          "do": 6.1,
+          "temperature": 28.7,
+          "ph": 7.98,
+          "salinity": 18.6,
+          "turbidity": 30
+        },
+        {
+          "timestamp": "2026-12-16T20:16:12.026Z",
+          "do": 6,
+          "temperature": 28.6,
+          "ph": 7.96,
+          "salinity": 18.6,
+          "turbidity": 32
+        },
+        {
+          "timestamp": "2026-12-16T21:16:12.026Z",
+          "do": 6,
+          "temperature": 28.4,
+          "ph": 7.94,
+          "salinity": 18.5,
+          "turbidity": 33
+        },
+        {
+          "timestamp": "2026-12-16T22:16:12.026Z",
+          "do": 5.9,
+          "temperature": 28.3,
+          "ph": 7.93,
+          "salinity": 18.4,
+          "turbidity": 32
+        },
+        {
+          "timestamp": "2026-12-16T23:16:12.026Z",
+          "do": 5.9,
+          "temperature": 28.3,
+          "ph": 7.92,
+          "salinity": 18.4,
+          "turbidity": 30
+        },
+        {
+          "timestamp": "2026-12-17T00:16:12.026Z",
+          "do": 5.9,
+          "temperature": 28.3,
+          "ph": 7.92,
+          "salinity": 18.5,
+          "turbidity": 29
+        },
+        {
+          "timestamp": "2026-12-17T01:16:12.026Z",
+          "do": 5.9,
+          "temperature": 28.3,
+          "ph": 7.92,
+          "salinity": 18.6,
+          "turbidity": 29
+        },
+        {
+          "timestamp": "2026-12-17T02:16:12.026Z",
+          "do": 6,
+          "temperature": 28.4,
+          "ph": 7.93,
+          "salinity": 18.6,
+          "turbidity": 31
+        },
+        {
+          "timestamp": "2026-12-17T03:16:12.026Z",
+          "do": 6,
+          "temperature": 28.5,
+          "ph": 7.94,
+          "salinity": 18.6,
+          "turbidity": 33
+        },
+        {
+          "timestamp": "2026-12-17T04:16:12.026Z",
+          "do": 6.1,
+          "temperature": 28.6,
+          "ph": 7.96,
+          "salinity": 18.4,
+          "turbidity": 33
+        },
+        {
+          "timestamp": "2026-12-17T05:16:12.026Z",
+          "do": 6.1,
+          "temperature": 28.8,
+          "ph": 7.98,
+          "salinity": 18.4,
+          "turbidity": 31
+        },
+        {
+          "timestamp": "2026-12-17T06:16:12.026Z",
+          "do": 6.2,
+          "temperature": 28.9,
+          "ph": 8,
+          "salinity": 18.4,
+          "turbidity": 29
+        },
+        {
+          "timestamp": "2026-12-17T07:16:12.026Z",
+          "do": 6.3,
+          "temperature": 29,
+          "ph": 8.02,
+          "salinity": 18.6,
+          "turbidity": 29
+        },
+        {
+          "timestamp": "2026-12-17T08:16:12.026Z",
+          "do": 6.3,
+          "temperature": 29.2,
+          "ph": 8.04,
+          "salinity": 18.6,
+          "turbidity": 31
+        },
+        {
+          "timestamp": "2026-12-17T09:16:12.026Z",
+          "do": 6.4,
+          "temperature": 29.3,
+          "ph": 8.06,
+          "salinity": 18.6,
+          "turbidity": 33
+        },
+        {
+          "timestamp": "2026-12-17T10:16:12.026Z",
+          "do": 6.4,
+          "temperature": 29.4,
+          "ph": 8.07,
+          "salinity": 18.5,
+          "turbidity": 33
+        },
+        {
+          "timestamp": "2026-12-17T11:16:12.026Z",
+          "do": 6.4,
+          "temperature": 29.4,
+          "ph": 8.08,
+          "salinity": 18.4,
+          "turbidity": 32
+        },
+        {
+          "timestamp": "2026-12-17T12:16:12.026Z",
+          "do": 6.4,
+          "temperature": 29.4,
+          "ph": 8.08,
+          "salinity": 18.4,
+          "turbidity": 30
+        },
+        {
+          "timestamp": "2026-12-17T13:16:12.026Z",
+          "do": 6.4,
+          "temperature": 29.4,
+          "ph": 8.08,
+          "salinity": 18.5,
+          "turbidity": 29
+        },
+        {
+          "timestamp": "2026-12-17T14:16:12.026Z",
+          "do": 6.4,
+          "temperature": 29.3,
+          "ph": 8.07,
+          "salinity": 18.6,
+          "turbidity": 30
+        },
+        {
+          "timestamp": "2026-12-17T15:16:12.026Z",
+          "do": 6.3,
+          "temperature": 29.2,
+          "ph": 8.06,
+          "salinity": 18.6,
+          "turbidity": 32
+        }
+      ],
+      "manualTests": [
+        {
+          "id": "MT-P1-1",
+          "pondId": "POND-001",
+          "testDate": "2026-12-10",
+          "submittedAt": "2026-12-10T15:16:12.026Z",
+          "ammonia": 0.06,
+          "nitrite": 0.12,
+          "nitrate": 14,
+          "alkalinity": 122
+        },
+        {
+          "id": "MT-P1-2",
+          "pondId": "POND-001",
+          "testDate": "2026-12-16",
+          "submittedAt": "2026-12-16T15:16:12.026Z",
+          "ammonia": 0.04,
+          "nitrite": 0.09,
+          "nitrate": 12.5,
+          "alkalinity": 128
+        }
+      ],
+      "ranges": {
+        "do": {
+          "min": 4.5,
+          "max": 8.5,
+          "warningLow": 4,
+          "warningHigh": 9.5,
+          "criticalLow": 3.2,
+          "criticalHigh": 11,
+          "unit": "mg/L"
+        },
+        "temperature": {
+          "min": 26,
+          "max": 31.5,
+          "warningLow": 24,
+          "warningHigh": 33,
+          "criticalLow": 21,
+          "criticalHigh": 34,
+          "unit": "°C"
+        },
+        "ph": {
+          "min": 7.5,
+          "max": 8.5,
+          "warningLow": 7.2,
+          "warningHigh": 8.8,
+          "criticalLow": 6.8,
+          "criticalHigh": 9.2,
+          "unit": "pH"
+        },
+        "salinity": {
+          "min": 14,
+          "max": 25,
+          "warningLow": 11,
+          "warningHigh": 29,
+          "criticalLow": 8,
+          "criticalHigh": 34,
+          "unit": "ppt"
+        },
+        "turbidity": {
+          "min": 20,
+          "max": 45,
+          "warningLow": 15,
+          "warningHigh": 60,
+          "criticalLow": 10,
+          "criticalHigh": 80,
+          "unit": "NTU"
+        },
+        "ammonia": {
+          "min": 0,
+          "max": 0.1,
+          "warningLow": 0,
+          "warningHigh": 0.25,
+          "criticalLow": 0,
+          "criticalHigh": 0.5,
+          "unit": "mg/L"
+        },
+        "nitrite": {
+          "min": 0,
+          "max": 0.25,
+          "warningLow": 0,
+          "warningHigh": 0.5,
+          "criticalLow": 0,
+          "criticalHigh": 1,
+          "unit": "mg/L"
+        },
+        "nitrate": {
+          "min": 0,
+          "max": 25,
+          "warningLow": 0,
+          "warningHigh": 40,
+          "criticalLow": 0,
+          "criticalHigh": 60,
+          "unit": "mg/L"
+        },
+        "alkalinity": {
+          "min": 100,
+          "max": 160,
+          "warningLow": 85,
+          "warningHigh": 185,
+          "criticalLow": 65,
+          "criticalHigh": 215,
+          "unit": "mg/L"
+        }
+      }
+    },
+    {
+      "id": "POND-002",
+      "name": "Pond B2 — Creek Side",
+      "areaAcres": 3,
+      "shrimpSeedCount": 300000,
+      "stockingDate": "2026-10-22",
+      "sensorNodeId": "AQX-NODE-P02",
+      "sensorConnected": true,
+      "lastCommunication": "2026-12-17T15:16:12.026Z",
+      "currentSensor": {
+        "timestamp": "2026-12-17T15:16:12.026Z",
+        "do": 4.1,
+        "temperature": 31.8,
+        "ph": 8.6,
+        "salinity": 22,
+        "turbidity": 48
+      },
+      "sensorHistory": [
+        {
+          "timestamp": "2026-11-17T15:16:12.026Z",
+          "do": 3.8,
+          "temperature": 31.1,
+          "ph": 8.51,
+          "salinity": 22.4,
+          "turbidity": 50
+        },
+        {
+          "timestamp": "2026-11-17T21:16:12.026Z",
+          "do": 4.3,
+          "temperature": 32.2,
+          "ph": 8.65,
+          "salinity": 22.4,
+          "turbidity": 52
+        },
+        {
+          "timestamp": "2026-11-18T03:16:12.026Z",
+          "do": 4.9,
+          "temperature": 33.3,
+          "ph": 8.79,
+          "salinity": 22.4,
+          "turbidity": 54
+        },
+        {
+          "timestamp": "2026-11-18T09:16:12.026Z",
+          "do": 4.3,
+          "temperature": 32.2,
+          "ph": 8.65,
+          "salinity": 22.4,
+          "turbidity": 52
+        },
+        {
+          "timestamp": "2026-11-18T15:16:12.026Z",
+          "do": 3.8,
+          "temperature": 31.1,
+          "ph": 8.51,
+          "salinity": 22.4,
+          "turbidity": 50
+        },
+        {
+          "timestamp": "2026-11-18T21:16:12.026Z",
+          "do": 4.3,
+          "temperature": 32.2,
+          "ph": 8.65,
+          "salinity": 22.4,
+          "turbidity": 52
+        },
+        {
+          "timestamp": "2026-11-19T03:16:12.026Z",
+          "do": 4.9,
+          "temperature": 33.3,
+          "ph": 8.79,
+          "salinity": 22.4,
+          "turbidity": 54
+        },
+        {
+          "timestamp": "2026-11-19T09:16:12.026Z",
+          "do": 4.3,
+          "temperature": 32.2,
+          "ph": 8.65,
+          "salinity": 22.4,
+          "turbidity": 52
+        },
+        {
+          "timestamp": "2026-11-19T15:16:12.026Z",
+          "do": 3.8,
+          "temperature": 31,
+          "ph": 8.5,
+          "salinity": 22.3,
+          "turbidity": 49
+        },
+        {
+          "timestamp": "2026-11-19T21:16:12.026Z",
+          "do": 4.3,
+          "temperature": 32.1,
+          "ph": 8.64,
+          "salinity": 22.3,
+          "turbidity": 51
+        },
+        {
+          "timestamp": "2026-11-20T03:16:12.026Z",
+          "do": 4.9,
+          "temperature": 33.2,
+          "ph": 8.78,
+          "salinity": 22.3,
+          "turbidity": 53
+        },
+        {
+          "timestamp": "2026-11-20T09:16:12.026Z",
+          "do": 4.3,
+          "temperature": 32.1,
+          "ph": 8.64,
+          "salinity": 22.3,
+          "turbidity": 51
+        },
+        {
+          "timestamp": "2026-11-20T15:16:12.026Z",
+          "do": 3.7,
+          "temperature": 30.9,
+          "ph": 8.48,
+          "salinity": 22.2,
+          "turbidity": 48
+        },
+        {
+          "timestamp": "2026-11-20T21:16:12.026Z",
+          "do": 4.2,
+          "temperature": 32,
+          "ph": 8.62,
+          "salinity": 22.2,
+          "turbidity": 50
+        },
+        {
+          "timestamp": "2026-11-21T03:16:12.026Z",
+          "do": 4.8,
+          "temperature": 33.1,
+          "ph": 8.76,
+          "salinity": 22.2,
+          "turbidity": 52
+        },
+        {
+          "timestamp": "2026-11-21T09:16:12.026Z",
+          "do": 4.2,
+          "temperature": 32,
+          "ph": 8.62,
+          "salinity": 22.2,
+          "turbidity": 50
+        },
+        {
+          "timestamp": "2026-11-21T15:16:12.026Z",
+          "do": 3.6,
+          "temperature": 30.7,
+          "ph": 8.46,
+          "salinity": 22,
+          "turbidity": 46
+        },
+        {
+          "timestamp": "2026-11-21T21:16:12.026Z",
+          "do": 4.1,
+          "temperature": 31.8,
+          "ph": 8.6,
+          "salinity": 22,
+          "turbidity": 48
+        },
+        {
+          "timestamp": "2026-11-22T03:16:12.026Z",
+          "do": 4.7,
+          "temperature": 32.9,
+          "ph": 8.74,
+          "salinity": 22,
+          "turbidity": 50
+        },
+        {
+          "timestamp": "2026-11-22T09:16:12.026Z",
+          "do": 4.1,
+          "temperature": 31.8,
+          "ph": 8.6,
+          "salinity": 22,
+          "turbidity": 48
+        },
+        {
+          "timestamp": "2026-11-22T15:16:12.026Z",
+          "do": 3.4,
+          "temperature": 30.5,
+          "ph": 8.44,
+          "salinity": 21.8,
+          "turbidity": 44
+        },
+        {
+          "timestamp": "2026-11-22T21:16:12.026Z",
+          "do": 4,
+          "temperature": 31.6,
+          "ph": 8.58,
+          "salinity": 21.8,
+          "turbidity": 46
+        },
+        {
+          "timestamp": "2026-11-23T03:16:12.026Z",
+          "do": 4.5,
+          "temperature": 32.7,
+          "ph": 8.72,
+          "salinity": 21.8,
+          "turbidity": 48
+        },
+        {
+          "timestamp": "2026-11-23T09:16:12.026Z",
+          "do": 4,
+          "temperature": 31.6,
+          "ph": 8.58,
+          "salinity": 21.8,
+          "turbidity": 46
+        },
+        {
+          "timestamp": "2026-11-23T15:16:12.026Z",
+          "do": 3.4,
+          "temperature": 30.4,
+          "ph": 8.42,
+          "salinity": 21.7,
+          "turbidity": 43
+        },
+        {
+          "timestamp": "2026-11-23T21:16:12.026Z",
+          "do": 3.9,
+          "temperature": 31.5,
+          "ph": 8.56,
+          "salinity": 21.7,
+          "turbidity": 45
+        },
+        {
+          "timestamp": "2026-11-24T03:16:12.026Z",
+          "do": 4.5,
+          "temperature": 32.6,
+          "ph": 8.7,
+          "salinity": 21.7,
+          "turbidity": 47
+        },
+        {
+          "timestamp": "2026-11-24T09:16:12.026Z",
+          "do": 3.9,
+          "temperature": 31.5,
+          "ph": 8.56,
+          "salinity": 21.7,
+          "turbidity": 45
+        },
+        {
+          "timestamp": "2026-11-24T15:16:12.026Z",
+          "do": 3.3,
+          "temperature": 30.3,
+          "ph": 8.41,
+          "salinity": 21.6,
+          "turbidity": 42
+        },
+        {
+          "timestamp": "2026-11-24T21:16:12.026Z",
+          "do": 3.9,
+          "temperature": 31.4,
+          "ph": 8.55,
+          "salinity": 21.6,
+          "turbidity": 44
+        },
+        {
+          "timestamp": "2026-11-25T03:16:12.026Z",
+          "do": 4.4,
+          "temperature": 32.5,
+          "ph": 8.69,
+          "salinity": 21.6,
+          "turbidity": 46
+        },
+        {
+          "timestamp": "2026-11-25T09:16:12.026Z",
+          "do": 3.9,
+          "temperature": 31.4,
+          "ph": 8.55,
+          "salinity": 21.6,
+          "turbidity": 44
+        },
+        {
+          "timestamp": "2026-11-25T15:16:12.026Z",
+          "do": 3.3,
+          "temperature": 30.3,
+          "ph": 8.41,
+          "salinity": 21.6,
+          "turbidity": 42
+        },
+        {
+          "timestamp": "2026-11-25T21:16:12.026Z",
+          "do": 3.9,
+          "temperature": 31.4,
+          "ph": 8.55,
+          "salinity": 21.6,
+          "turbidity": 44
+        },
+        {
+          "timestamp": "2026-11-26T03:16:12.026Z",
+          "do": 4.4,
+          "temperature": 32.5,
+          "ph": 8.69,
+          "salinity": 21.6,
+          "turbidity": 46
+        },
+        {
+          "timestamp": "2026-11-26T09:16:12.026Z",
+          "do": 3.9,
+          "temperature": 31.4,
+          "ph": 8.55,
+          "salinity": 21.6,
+          "turbidity": 44
+        },
+        {
+          "timestamp": "2026-11-26T15:16:12.026Z",
+          "do": 3.4,
+          "temperature": 30.4,
+          "ph": 8.42,
+          "salinity": 21.7,
+          "turbidity": 43
+        },
+        {
+          "timestamp": "2026-11-26T21:16:12.026Z",
+          "do": 3.9,
+          "temperature": 31.5,
+          "ph": 8.56,
+          "salinity": 21.7,
+          "turbidity": 45
+        },
+        {
+          "timestamp": "2026-11-27T03:16:12.026Z",
+          "do": 4.5,
+          "temperature": 32.6,
+          "ph": 8.7,
+          "salinity": 21.7,
+          "turbidity": 47
+        },
+        {
+          "timestamp": "2026-11-27T09:16:12.026Z",
+          "do": 3.9,
+          "temperature": 31.5,
+          "ph": 8.56,
+          "salinity": 21.7,
+          "turbidity": 45
+        },
+        {
+          "timestamp": "2026-11-27T15:16:12.026Z",
+          "do": 3.4,
+          "temperature": 30.5,
+          "ph": 8.44,
+          "salinity": 21.8,
+          "turbidity": 44
+        },
+        {
+          "timestamp": "2026-11-27T21:16:12.026Z",
+          "do": 4,
+          "temperature": 31.6,
+          "ph": 8.58,
+          "salinity": 21.8,
+          "turbidity": 46
+        },
+        {
+          "timestamp": "2026-11-28T03:16:12.026Z",
+          "do": 4.5,
+          "temperature": 32.7,
+          "ph": 8.72,
+          "salinity": 21.8,
+          "turbidity": 48
+        },
+        {
+          "timestamp": "2026-11-28T09:16:12.026Z",
+          "do": 4,
+          "temperature": 31.6,
+          "ph": 8.58,
+          "salinity": 21.8,
+          "turbidity": 46
+        },
+        {
+          "timestamp": "2026-11-28T15:16:12.026Z",
+          "do": 3.5,
+          "temperature": 30.7,
+          "ph": 8.46,
+          "salinity": 22,
+          "turbidity": 46
+        },
+        {
+          "timestamp": "2026-11-28T21:16:12.026Z",
+          "do": 4.1,
+          "temperature": 31.8,
+          "ph": 8.6,
+          "salinity": 22,
+          "turbidity": 48
+        },
+        {
+          "timestamp": "2026-11-29T03:16:12.026Z",
+          "do": 4.6,
+          "temperature": 32.9,
+          "ph": 8.74,
+          "salinity": 22,
+          "turbidity": 50
+        },
+        {
+          "timestamp": "2026-11-29T09:16:12.026Z",
+          "do": 4.1,
+          "temperature": 31.8,
+          "ph": 8.6,
+          "salinity": 22,
+          "turbidity": 48
+        },
+        {
+          "timestamp": "2026-11-29T15:16:12.026Z",
+          "do": 3.7,
+          "temperature": 30.9,
+          "ph": 8.48,
+          "salinity": 22.2,
+          "turbidity": 48
+        },
+        {
+          "timestamp": "2026-11-29T21:16:12.026Z",
+          "do": 4.2,
+          "temperature": 32,
+          "ph": 8.62,
+          "salinity": 22.2,
+          "turbidity": 50
+        },
+        {
+          "timestamp": "2026-11-30T03:16:12.026Z",
+          "do": 4.8,
+          "temperature": 33.1,
+          "ph": 8.76,
+          "salinity": 22.2,
+          "turbidity": 52
+        },
+        {
+          "timestamp": "2026-11-30T09:16:12.026Z",
+          "do": 4.2,
+          "temperature": 32,
+          "ph": 8.62,
+          "salinity": 22.2,
+          "turbidity": 50
+        },
+        {
+          "timestamp": "2026-11-30T15:16:12.026Z",
+          "do": 3.7,
+          "temperature": 31,
+          "ph": 8.5,
+          "salinity": 22.3,
+          "turbidity": 49
+        },
+        {
+          "timestamp": "2026-11-30T21:16:12.026Z",
+          "do": 4.3,
+          "temperature": 32.1,
+          "ph": 8.64,
+          "salinity": 22.3,
+          "turbidity": 51
+        },
+        {
+          "timestamp": "2026-12-01T03:16:12.026Z",
+          "do": 4.8,
+          "temperature": 33.2,
+          "ph": 8.78,
+          "salinity": 22.3,
+          "turbidity": 53
+        },
+        {
+          "timestamp": "2026-12-01T09:16:12.026Z",
+          "do": 4.3,
+          "temperature": 32.1,
+          "ph": 8.64,
+          "salinity": 22.3,
+          "turbidity": 51
+        },
+        {
+          "timestamp": "2026-12-01T15:16:12.026Z",
+          "do": 3.8,
+          "temperature": 31.1,
+          "ph": 8.51,
+          "salinity": 22.4,
+          "turbidity": 50
+        },
+        {
+          "timestamp": "2026-12-01T21:16:12.026Z",
+          "do": 4.3,
+          "temperature": 32.2,
+          "ph": 8.65,
+          "salinity": 22.4,
+          "turbidity": 52
+        },
+        {
+          "timestamp": "2026-12-02T03:16:12.026Z",
+          "do": 4.9,
+          "temperature": 33.3,
+          "ph": 8.79,
+          "salinity": 22.4,
+          "turbidity": 54
+        },
+        {
+          "timestamp": "2026-12-02T09:16:12.026Z",
+          "do": 4.3,
+          "temperature": 32.2,
+          "ph": 8.65,
+          "salinity": 22.4,
+          "turbidity": 52
+        },
+        {
+          "timestamp": "2026-12-02T15:16:12.026Z",
+          "do": 3.8,
+          "temperature": 31.1,
+          "ph": 8.51,
+          "salinity": 22.4,
+          "turbidity": 50
+        },
+        {
+          "timestamp": "2026-12-02T21:16:12.026Z",
+          "do": 4.3,
+          "temperature": 32.2,
+          "ph": 8.65,
+          "salinity": 22.4,
+          "turbidity": 52
+        },
+        {
+          "timestamp": "2026-12-03T03:16:12.026Z",
+          "do": 4.9,
+          "temperature": 33.3,
+          "ph": 8.79,
+          "salinity": 22.4,
+          "turbidity": 54
+        },
+        {
+          "timestamp": "2026-12-03T09:16:12.026Z",
+          "do": 4.3,
+          "temperature": 32.2,
+          "ph": 8.65,
+          "salinity": 22.4,
+          "turbidity": 52
+        },
+        {
+          "timestamp": "2026-12-03T15:16:12.026Z",
+          "do": 3.7,
+          "temperature": 31,
+          "ph": 8.5,
+          "salinity": 22.3,
+          "turbidity": 49
+        },
+        {
+          "timestamp": "2026-12-03T21:16:12.026Z",
+          "do": 4.3,
+          "temperature": 32.1,
+          "ph": 8.64,
+          "salinity": 22.3,
+          "turbidity": 51
+        },
+        {
+          "timestamp": "2026-12-04T03:16:12.026Z",
+          "do": 4.8,
+          "temperature": 33.2,
+          "ph": 8.78,
+          "salinity": 22.3,
+          "turbidity": 53
+        },
+        {
+          "timestamp": "2026-12-04T09:16:12.026Z",
+          "do": 4.3,
+          "temperature": 32.1,
+          "ph": 8.64,
+          "salinity": 22.3,
+          "turbidity": 51
+        },
+        {
+          "timestamp": "2026-12-04T15:16:12.026Z",
+          "do": 3.7,
+          "temperature": 30.9,
+          "ph": 8.48,
+          "salinity": 22.2,
+          "turbidity": 48
+        },
+        {
+          "timestamp": "2026-12-04T21:16:12.026Z",
+          "do": 4.2,
+          "temperature": 32,
+          "ph": 8.62,
+          "salinity": 22.2,
+          "turbidity": 50
+        },
+        {
+          "timestamp": "2026-12-05T03:16:12.026Z",
+          "do": 4.8,
+          "temperature": 33.1,
+          "ph": 8.76,
+          "salinity": 22.2,
+          "turbidity": 52
+        },
+        {
+          "timestamp": "2026-12-05T09:16:12.026Z",
+          "do": 4.2,
+          "temperature": 32,
+          "ph": 8.62,
+          "salinity": 22.2,
+          "turbidity": 50
+        },
+        {
+          "timestamp": "2026-12-05T15:16:12.026Z",
+          "do": 3.6,
+          "temperature": 30.7,
+          "ph": 8.46,
+          "salinity": 22,
+          "turbidity": 46
+        },
+        {
+          "timestamp": "2026-12-05T21:16:12.026Z",
+          "do": 4.1,
+          "temperature": 31.8,
+          "ph": 8.6,
+          "salinity": 22,
+          "turbidity": 48
+        },
+        {
+          "timestamp": "2026-12-06T03:16:12.026Z",
+          "do": 4.7,
+          "temperature": 32.9,
+          "ph": 8.74,
+          "salinity": 22,
+          "turbidity": 50
+        },
+        {
+          "timestamp": "2026-12-06T09:16:12.026Z",
+          "do": 4.1,
+          "temperature": 31.8,
+          "ph": 8.6,
+          "salinity": 22,
+          "turbidity": 48
+        },
+        {
+          "timestamp": "2026-12-06T15:16:12.026Z",
+          "do": 3.4,
+          "temperature": 30.5,
+          "ph": 8.44,
+          "salinity": 21.8,
+          "turbidity": 44
+        },
+        {
+          "timestamp": "2026-12-06T21:16:12.026Z",
+          "do": 4,
+          "temperature": 31.6,
+          "ph": 8.58,
+          "salinity": 21.8,
+          "turbidity": 46
+        },
+        {
+          "timestamp": "2026-12-07T03:16:12.026Z",
+          "do": 4.5,
+          "temperature": 32.7,
+          "ph": 8.72,
+          "salinity": 21.8,
+          "turbidity": 48
+        },
+        {
+          "timestamp": "2026-12-07T09:16:12.026Z",
+          "do": 4,
+          "temperature": 31.6,
+          "ph": 8.58,
+          "salinity": 21.8,
+          "turbidity": 46
+        },
+        {
+          "timestamp": "2026-12-07T15:16:12.026Z",
+          "do": 3.4,
+          "temperature": 30.4,
+          "ph": 8.42,
+          "salinity": 21.7,
+          "turbidity": 43
+        },
+        {
+          "timestamp": "2026-12-07T21:16:12.026Z",
+          "do": 3.9,
+          "temperature": 31.5,
+          "ph": 8.56,
+          "salinity": 21.7,
+          "turbidity": 45
+        },
+        {
+          "timestamp": "2026-12-08T03:16:12.026Z",
+          "do": 4.5,
+          "temperature": 32.6,
+          "ph": 8.7,
+          "salinity": 21.7,
+          "turbidity": 47
+        },
+        {
+          "timestamp": "2026-12-08T09:16:12.026Z",
+          "do": 3.9,
+          "temperature": 31.5,
+          "ph": 8.56,
+          "salinity": 21.7,
+          "turbidity": 45
+        },
+        {
+          "timestamp": "2026-12-08T15:16:12.026Z",
+          "do": 3.3,
+          "temperature": 30.3,
+          "ph": 8.41,
+          "salinity": 21.6,
+          "turbidity": 42
+        },
+        {
+          "timestamp": "2026-12-08T21:16:12.026Z",
+          "do": 3.9,
+          "temperature": 31.4,
+          "ph": 8.55,
+          "salinity": 21.6,
+          "turbidity": 44
+        },
+        {
+          "timestamp": "2026-12-09T03:16:12.026Z",
+          "do": 4.4,
+          "temperature": 32.5,
+          "ph": 8.69,
+          "salinity": 21.6,
+          "turbidity": 46
+        },
+        {
+          "timestamp": "2026-12-09T09:16:12.026Z",
+          "do": 3.9,
+          "temperature": 31.4,
+          "ph": 8.55,
+          "salinity": 21.6,
+          "turbidity": 44
+        },
+        {
+          "timestamp": "2026-12-09T15:16:12.026Z",
+          "do": 3.3,
+          "temperature": 30.3,
+          "ph": 8.41,
+          "salinity": 21.6,
+          "turbidity": 42
+        },
+        {
+          "timestamp": "2026-12-09T21:16:12.026Z",
+          "do": 3.9,
+          "temperature": 31.4,
+          "ph": 8.55,
+          "salinity": 21.6,
+          "turbidity": 44
+        },
+        {
+          "timestamp": "2026-12-10T03:16:12.026Z",
+          "do": 4.4,
+          "temperature": 32.5,
+          "ph": 8.69,
+          "salinity": 21.6,
+          "turbidity": 46
+        },
+        {
+          "timestamp": "2026-12-10T09:16:12.026Z",
+          "do": 3.9,
+          "temperature": 31.4,
+          "ph": 8.55,
+          "salinity": 21.6,
+          "turbidity": 44
+        },
+        {
+          "timestamp": "2026-12-10T15:16:12.026Z",
+          "do": 3.4,
+          "temperature": 30.4,
+          "ph": 8.42,
+          "salinity": 21.7,
+          "turbidity": 43
+        },
+        {
+          "timestamp": "2026-12-10T21:16:12.026Z",
+          "do": 3.9,
+          "temperature": 31.5,
+          "ph": 8.56,
+          "salinity": 21.7,
+          "turbidity": 45
+        },
+        {
+          "timestamp": "2026-12-11T03:16:12.026Z",
+          "do": 4.5,
+          "temperature": 32.6,
+          "ph": 8.7,
+          "salinity": 21.7,
+          "turbidity": 47
+        },
+        {
+          "timestamp": "2026-12-11T09:16:12.026Z",
+          "do": 3.9,
+          "temperature": 31.5,
+          "ph": 8.56,
+          "salinity": 21.7,
+          "turbidity": 45
+        },
+        {
+          "timestamp": "2026-12-11T15:16:12.026Z",
+          "do": 3.4,
+          "temperature": 30.5,
+          "ph": 8.44,
+          "salinity": 21.8,
+          "turbidity": 44
+        },
+        {
+          "timestamp": "2026-12-11T21:16:12.026Z",
+          "do": 4,
+          "temperature": 31.6,
+          "ph": 8.58,
+          "salinity": 21.8,
+          "turbidity": 46
+        },
+        {
+          "timestamp": "2026-12-12T03:16:12.026Z",
+          "do": 4.5,
+          "temperature": 32.7,
+          "ph": 8.72,
+          "salinity": 21.8,
+          "turbidity": 48
+        },
+        {
+          "timestamp": "2026-12-12T09:16:12.026Z",
+          "do": 4,
+          "temperature": 31.6,
+          "ph": 8.58,
+          "salinity": 21.8,
+          "turbidity": 46
+        },
+        {
+          "timestamp": "2026-12-12T15:16:12.026Z",
+          "do": 3.5,
+          "temperature": 30.7,
+          "ph": 8.46,
+          "salinity": 22,
+          "turbidity": 46
+        },
+        {
+          "timestamp": "2026-12-12T21:16:12.026Z",
+          "do": 4.1,
+          "temperature": 31.8,
+          "ph": 8.6,
+          "salinity": 22,
+          "turbidity": 48
+        },
+        {
+          "timestamp": "2026-12-13T03:16:12.026Z",
+          "do": 4.6,
+          "temperature": 32.9,
+          "ph": 8.74,
+          "salinity": 22,
+          "turbidity": 50
+        },
+        {
+          "timestamp": "2026-12-13T09:16:12.026Z",
+          "do": 4.1,
+          "temperature": 31.8,
+          "ph": 8.6,
+          "salinity": 22,
+          "turbidity": 48
+        },
+        {
+          "timestamp": "2026-12-13T15:16:12.026Z",
+          "do": 3.7,
+          "temperature": 30.9,
+          "ph": 8.48,
+          "salinity": 22.2,
+          "turbidity": 48
+        },
+        {
+          "timestamp": "2026-12-13T21:16:12.026Z",
+          "do": 4.2,
+          "temperature": 32,
+          "ph": 8.62,
+          "salinity": 22.2,
+          "turbidity": 50
+        },
+        {
+          "timestamp": "2026-12-14T03:16:12.026Z",
+          "do": 4.8,
+          "temperature": 33.1,
+          "ph": 8.76,
+          "salinity": 22.2,
+          "turbidity": 52
+        },
+        {
+          "timestamp": "2026-12-14T09:16:12.026Z",
+          "do": 4.2,
+          "temperature": 32,
+          "ph": 8.62,
+          "salinity": 22.2,
+          "turbidity": 50
+        },
+        {
+          "timestamp": "2026-12-14T15:16:12.026Z",
+          "do": 3.7,
+          "temperature": 31,
+          "ph": 8.5,
+          "salinity": 22.3,
+          "turbidity": 49
+        },
+        {
+          "timestamp": "2026-12-14T21:16:12.026Z",
+          "do": 4.3,
+          "temperature": 32.1,
+          "ph": 8.64,
+          "salinity": 22.3,
+          "turbidity": 51
+        },
+        {
+          "timestamp": "2026-12-15T03:16:12.026Z",
+          "do": 4.8,
+          "temperature": 33.2,
+          "ph": 8.78,
+          "salinity": 22.3,
+          "turbidity": 53
+        },
+        {
+          "timestamp": "2026-12-15T09:16:12.026Z",
+          "do": 4.3,
+          "temperature": 32.1,
+          "ph": 8.64,
+          "salinity": 22.3,
+          "turbidity": 51
+        },
+        {
+          "timestamp": "2026-12-15T15:16:12.026Z",
+          "do": 3.8,
+          "temperature": 31.1,
+          "ph": 8.51,
+          "salinity": 22.4,
+          "turbidity": 50
+        },
+        {
+          "timestamp": "2026-12-15T21:16:12.026Z",
+          "do": 4.3,
+          "temperature": 32.2,
+          "ph": 8.65,
+          "salinity": 22.4,
+          "turbidity": 52
+        },
+        {
+          "timestamp": "2026-12-16T03:16:12.026Z",
+          "do": 4.9,
+          "temperature": 33.3,
+          "ph": 8.79,
+          "salinity": 22.4,
+          "turbidity": 54
+        },
+        {
+          "timestamp": "2026-12-16T09:16:12.026Z",
+          "do": 4.3,
+          "temperature": 32.2,
+          "ph": 8.65,
+          "salinity": 22.4,
+          "turbidity": 52
+        },
+        {
+          "timestamp": "2026-12-16T16:16:12.026Z",
+          "do": 4.3,
+          "temperature": 32.1,
+          "ph": 8.64,
+          "salinity": 22,
+          "turbidity": 50
+        },
+        {
+          "timestamp": "2026-12-16T17:16:12.026Z",
+          "do": 4.2,
+          "temperature": 32,
+          "ph": 8.62,
+          "salinity": 21.9,
+          "turbidity": 49
+        },
+        {
+          "timestamp": "2026-12-16T18:16:12.026Z",
+          "do": 4.1,
+          "temperature": 31.8,
+          "ph": 8.6,
+          "salinity": 21.9,
+          "turbidity": 47
+        },
+        {
+          "timestamp": "2026-12-16T19:16:12.026Z",
+          "do": 4,
+          "temperature": 31.6,
+          "ph": 8.58,
+          "salinity": 22,
+          "turbidity": 46
+        },
+        {
+          "timestamp": "2026-12-16T20:16:12.026Z",
+          "do": 3.9,
+          "temperature": 31.5,
+          "ph": 8.56,
+          "salinity": 22.1,
+          "turbidity": 47
+        },
+        {
+          "timestamp": "2026-12-16T21:16:12.026Z",
+          "do": 3.9,
+          "temperature": 31.3,
+          "ph": 8.54,
+          "salinity": 22.1,
+          "turbidity": 49
+        },
+        {
+          "timestamp": "2026-12-16T22:16:12.026Z",
+          "do": 3.8,
+          "temperature": 31.2,
+          "ph": 8.53,
+          "salinity": 22,
+          "turbidity": 50
+        },
+        {
+          "timestamp": "2026-12-16T23:16:12.026Z",
+          "do": 3.8,
+          "temperature": 31.2,
+          "ph": 8.52,
+          "salinity": 21.9,
+          "turbidity": 49
+        },
+        {
+          "timestamp": "2026-12-17T00:16:12.026Z",
+          "do": 3.8,
+          "temperature": 31.2,
+          "ph": 8.52,
+          "salinity": 21.9,
+          "turbidity": 47
+        },
+        {
+          "timestamp": "2026-12-17T01:16:12.026Z",
+          "do": 3.8,
+          "temperature": 31.2,
+          "ph": 8.52,
+          "salinity": 22,
+          "turbidity": 46
+        },
+        {
+          "timestamp": "2026-12-17T02:16:12.026Z",
+          "do": 3.9,
+          "temperature": 31.3,
+          "ph": 8.53,
+          "salinity": 22.1,
+          "turbidity": 46
+        },
+        {
+          "timestamp": "2026-12-17T03:16:12.026Z",
+          "do": 3.9,
+          "temperature": 31.4,
+          "ph": 8.54,
+          "salinity": 22.1,
+          "turbidity": 48
+        },
+        {
+          "timestamp": "2026-12-17T04:16:12.026Z",
+          "do": 4,
+          "temperature": 31.5,
+          "ph": 8.56,
+          "salinity": 22.1,
+          "turbidity": 50
+        },
+        {
+          "timestamp": "2026-12-17T05:16:12.026Z",
+          "do": 4,
+          "temperature": 31.7,
+          "ph": 8.58,
+          "salinity": 21.9,
+          "turbidity": 50
+        },
+        {
+          "timestamp": "2026-12-17T06:16:12.026Z",
+          "do": 4.1,
+          "temperature": 31.8,
+          "ph": 8.6,
+          "salinity": 21.9,
+          "turbidity": 48
+        },
+        {
+          "timestamp": "2026-12-17T07:16:12.026Z",
+          "do": 4.2,
+          "temperature": 31.9,
+          "ph": 8.62,
+          "salinity": 21.9,
+          "turbidity": 46
+        },
+        {
+          "timestamp": "2026-12-17T08:16:12.026Z",
+          "do": 4.2,
+          "temperature": 32.1,
+          "ph": 8.64,
+          "salinity": 22.1,
+          "turbidity": 46
+        },
+        {
+          "timestamp": "2026-12-17T09:16:12.026Z",
+          "do": 4.3,
+          "temperature": 32.2,
+          "ph": 8.66,
+          "salinity": 22.1,
+          "turbidity": 48
+        },
+        {
+          "timestamp": "2026-12-17T10:16:12.026Z",
+          "do": 4.3,
+          "temperature": 32.3,
+          "ph": 8.67,
+          "salinity": 22.1,
+          "turbidity": 50
+        },
+        {
+          "timestamp": "2026-12-17T11:16:12.026Z",
+          "do": 4.3,
+          "temperature": 32.3,
+          "ph": 8.68,
+          "salinity": 22,
+          "turbidity": 50
+        },
+        {
+          "timestamp": "2026-12-17T12:16:12.026Z",
+          "do": 4.3,
+          "temperature": 32.3,
+          "ph": 8.68,
+          "salinity": 21.9,
+          "turbidity": 49
+        },
+        {
+          "timestamp": "2026-12-17T13:16:12.026Z",
+          "do": 4.3,
+          "temperature": 32.3,
+          "ph": 8.68,
+          "salinity": 21.9,
+          "turbidity": 47
+        },
+        {
+          "timestamp": "2026-12-17T14:16:12.026Z",
+          "do": 4.3,
+          "temperature": 32.2,
+          "ph": 8.67,
+          "salinity": 22,
+          "turbidity": 46
+        },
+        {
+          "timestamp": "2026-12-17T15:16:12.026Z",
+          "do": 4.2,
+          "temperature": 32.1,
+          "ph": 8.66,
+          "salinity": 22.1,
+          "turbidity": 47
+        }
+      ],
+      "manualTests": [
+        {
+          "id": "MT-P2-1",
+          "pondId": "POND-002",
+          "testDate": "2026-12-12",
+          "submittedAt": "2026-12-12T15:16:12.026Z",
+          "ammonia": 0.14,
+          "nitrite": 0.22,
+          "nitrate": 18,
+          "alkalinity": 112
+        },
+        {
+          "id": "MT-P2-2",
+          "pondId": "POND-002",
+          "testDate": "2026-12-16",
+          "submittedAt": "2026-12-16T15:16:12.026Z",
+          "ammonia": 0.28,
+          "nitrite": 0.38,
+          "nitrate": 22,
+          "alkalinity": 108
+        }
+      ],
+      "ranges": {
+        "do": {
+          "min": 4.5,
+          "max": 8.5,
+          "warningLow": 4,
+          "warningHigh": 9.5,
+          "criticalLow": 3.2,
+          "criticalHigh": 11,
+          "unit": "mg/L"
+        },
+        "temperature": {
+          "min": 26,
+          "max": 31.5,
+          "warningLow": 24,
+          "warningHigh": 33,
+          "criticalLow": 21,
+          "criticalHigh": 34,
+          "unit": "°C"
+        },
+        "ph": {
+          "min": 7.5,
+          "max": 8.5,
+          "warningLow": 7.2,
+          "warningHigh": 8.8,
+          "criticalLow": 6.8,
+          "criticalHigh": 9.2,
+          "unit": "pH"
+        },
+        "salinity": {
+          "min": 14,
+          "max": 25,
+          "warningLow": 11,
+          "warningHigh": 29,
+          "criticalLow": 8,
+          "criticalHigh": 34,
+          "unit": "ppt"
+        },
+        "turbidity": {
+          "min": 20,
+          "max": 45,
+          "warningLow": 15,
+          "warningHigh": 60,
+          "criticalLow": 10,
+          "criticalHigh": 80,
+          "unit": "NTU"
+        },
+        "ammonia": {
+          "min": 0,
+          "max": 0.1,
+          "warningLow": 0,
+          "warningHigh": 0.25,
+          "criticalLow": 0,
+          "criticalHigh": 0.5,
+          "unit": "mg/L"
+        },
+        "nitrite": {
+          "min": 0,
+          "max": 0.25,
+          "warningLow": 0,
+          "warningHigh": 0.5,
+          "criticalLow": 0,
+          "criticalHigh": 1,
+          "unit": "mg/L"
+        },
+        "nitrate": {
+          "min": 0,
+          "max": 25,
+          "warningLow": 0,
+          "warningHigh": 40,
+          "criticalLow": 0,
+          "criticalHigh": 60,
+          "unit": "mg/L"
+        },
+        "alkalinity": {
+          "min": 100,
+          "max": 160,
+          "warningLow": 85,
+          "warningHigh": 185,
+          "criticalLow": 65,
+          "criticalHigh": 215,
+          "unit": "mg/L"
+        }
+      }
+    },
+    {
+      "id": "POND-003",
+      "name": "Pond C3 — South Basin",
+      "areaAcres": 1.8,
+      "shrimpSeedCount": 180000,
+      "stockingDate": "2026-10-10",
+      "sensorNodeId": "AQX-NODE-P03",
+      "sensorConnected": true,
+      "lastCommunication": "2026-12-17T15:16:12.026Z",
+      "currentSensor": {
+        "timestamp": "2026-12-17T15:16:12.026Z",
+        "do": 2.9,
+        "temperature": 34.3,
+        "ph": 7.4,
+        "salinity": 16.5,
+        "turbidity": 64
+      },
+      "sensorHistory": [
+        {
+          "timestamp": "2026-11-17T15:16:12.026Z",
+          "do": 2.5,
+          "temperature": 33.5,
+          "ph": 7.3,
+          "salinity": 16.8,
+          "turbidity": 65
+        },
+        {
+          "timestamp": "2026-11-17T21:16:12.026Z",
+          "do": 3.1,
+          "temperature": 34.6,
+          "ph": 7.44,
+          "salinity": 16.8,
+          "turbidity": 67
+        },
+        {
+          "timestamp": "2026-11-18T03:16:12.026Z",
+          "do": 3.6,
+          "temperature": 35.7,
+          "ph": 7.58,
+          "salinity": 16.8,
+          "turbidity": 69
+        },
+        {
+          "timestamp": "2026-11-18T09:16:12.026Z",
+          "do": 3.1,
+          "temperature": 34.6,
+          "ph": 7.44,
+          "salinity": 16.8,
+          "turbidity": 67
+        },
+        {
+          "timestamp": "2026-11-18T15:16:12.026Z",
+          "do": 2.6,
+          "temperature": 33.6,
+          "ph": 7.31,
+          "salinity": 16.9,
+          "turbidity": 66
+        },
+        {
+          "timestamp": "2026-11-18T21:16:12.026Z",
+          "do": 3.1,
+          "temperature": 34.7,
+          "ph": 7.45,
+          "salinity": 16.9,
+          "turbidity": 68
+        },
+        {
+          "timestamp": "2026-11-19T03:16:12.026Z",
+          "do": 3.7,
+          "temperature": 35.8,
+          "ph": 7.59,
+          "salinity": 16.9,
+          "turbidity": 70
+        },
+        {
+          "timestamp": "2026-11-19T09:16:12.026Z",
+          "do": 3.1,
+          "temperature": 34.7,
+          "ph": 7.45,
+          "salinity": 16.9,
+          "turbidity": 68
+        },
+        {
+          "timestamp": "2026-11-19T15:16:12.026Z",
+          "do": 2.6,
+          "temperature": 33.6,
+          "ph": 7.31,
+          "salinity": 16.9,
+          "turbidity": 66
+        },
+        {
+          "timestamp": "2026-11-19T21:16:12.026Z",
+          "do": 3.1,
+          "temperature": 34.7,
+          "ph": 7.45,
+          "salinity": 16.9,
+          "turbidity": 68
+        },
+        {
+          "timestamp": "2026-11-20T03:16:12.026Z",
+          "do": 3.7,
+          "temperature": 35.8,
+          "ph": 7.59,
+          "salinity": 16.9,
+          "turbidity": 70
+        },
+        {
+          "timestamp": "2026-11-20T09:16:12.026Z",
+          "do": 3.1,
+          "temperature": 34.7,
+          "ph": 7.45,
+          "salinity": 16.9,
+          "turbidity": 68
+        },
+        {
+          "timestamp": "2026-11-20T15:16:12.026Z",
+          "do": 2.6,
+          "temperature": 33.5,
+          "ph": 7.3,
+          "salinity": 16.8,
+          "turbidity": 65
+        },
+        {
+          "timestamp": "2026-11-20T21:16:12.026Z",
+          "do": 3.1,
+          "temperature": 34.6,
+          "ph": 7.44,
+          "salinity": 16.8,
+          "turbidity": 67
+        },
+        {
+          "timestamp": "2026-11-21T03:16:12.026Z",
+          "do": 3.7,
+          "temperature": 35.7,
+          "ph": 7.58,
+          "salinity": 16.8,
+          "turbidity": 69
+        },
+        {
+          "timestamp": "2026-11-21T09:16:12.026Z",
+          "do": 3.1,
+          "temperature": 34.6,
+          "ph": 7.44,
+          "salinity": 16.8,
+          "turbidity": 67
+        },
+        {
+          "timestamp": "2026-11-21T15:16:12.026Z",
+          "do": 2.5,
+          "temperature": 33.4,
+          "ph": 7.28,
+          "salinity": 16.7,
+          "turbidity": 64
+        },
+        {
+          "timestamp": "2026-11-21T21:16:12.026Z",
+          "do": 3,
+          "temperature": 34.5,
+          "ph": 7.42,
+          "salinity": 16.7,
+          "turbidity": 66
+        },
+        {
+          "timestamp": "2026-11-22T03:16:12.026Z",
+          "do": 3.6,
+          "temperature": 35.6,
+          "ph": 7.56,
+          "salinity": 16.7,
+          "turbidity": 68
+        },
+        {
+          "timestamp": "2026-11-22T09:16:12.026Z",
+          "do": 3,
+          "temperature": 34.5,
+          "ph": 7.42,
+          "salinity": 16.7,
+          "turbidity": 66
+        },
+        {
+          "timestamp": "2026-11-22T15:16:12.026Z",
+          "do": 2.4,
+          "temperature": 33.2,
+          "ph": 7.26,
+          "salinity": 16.5,
+          "turbidity": 62
+        },
+        {
+          "timestamp": "2026-11-22T21:16:12.026Z",
+          "do": 2.9,
+          "temperature": 34.3,
+          "ph": 7.4,
+          "salinity": 16.5,
+          "turbidity": 64
+        },
+        {
+          "timestamp": "2026-11-23T03:16:12.026Z",
+          "do": 3.5,
+          "temperature": 35.4,
+          "ph": 7.54,
+          "salinity": 16.5,
+          "turbidity": 66
+        },
+        {
+          "timestamp": "2026-11-23T09:16:12.026Z",
+          "do": 2.9,
+          "temperature": 34.3,
+          "ph": 7.4,
+          "salinity": 16.5,
+          "turbidity": 64
+        },
+        {
+          "timestamp": "2026-11-23T15:16:12.026Z",
+          "do": 2.2,
+          "temperature": 33,
+          "ph": 7.24,
+          "salinity": 16.3,
+          "turbidity": 60
+        },
+        {
+          "timestamp": "2026-11-23T21:16:12.026Z",
+          "do": 2.8,
+          "temperature": 34.1,
+          "ph": 7.38,
+          "salinity": 16.3,
+          "turbidity": 62
+        },
+        {
+          "timestamp": "2026-11-24T03:16:12.026Z",
+          "do": 3.3,
+          "temperature": 35.2,
+          "ph": 7.52,
+          "salinity": 16.3,
+          "turbidity": 64
+        },
+        {
+          "timestamp": "2026-11-24T09:16:12.026Z",
+          "do": 2.8,
+          "temperature": 34.1,
+          "ph": 7.38,
+          "salinity": 16.3,
+          "turbidity": 62
+        },
+        {
+          "timestamp": "2026-11-24T15:16:12.026Z",
+          "do": 2.2,
+          "temperature": 32.9,
+          "ph": 7.22,
+          "salinity": 16.2,
+          "turbidity": 59
+        },
+        {
+          "timestamp": "2026-11-24T21:16:12.026Z",
+          "do": 2.7,
+          "temperature": 34,
+          "ph": 7.36,
+          "salinity": 16.2,
+          "turbidity": 61
+        },
+        {
+          "timestamp": "2026-11-25T03:16:12.026Z",
+          "do": 3.3,
+          "temperature": 35.1,
+          "ph": 7.5,
+          "salinity": 16.2,
+          "turbidity": 63
+        },
+        {
+          "timestamp": "2026-11-25T09:16:12.026Z",
+          "do": 2.7,
+          "temperature": 34,
+          "ph": 7.36,
+          "salinity": 16.2,
+          "turbidity": 61
+        },
+        {
+          "timestamp": "2026-11-25T15:16:12.026Z",
+          "do": 2.2,
+          "temperature": 32.8,
+          "ph": 7.21,
+          "salinity": 16.1,
+          "turbidity": 58
+        },
+        {
+          "timestamp": "2026-11-25T21:16:12.026Z",
+          "do": 2.7,
+          "temperature": 33.9,
+          "ph": 7.35,
+          "salinity": 16.1,
+          "turbidity": 60
+        },
+        {
+          "timestamp": "2026-11-26T03:16:12.026Z",
+          "do": 3.2,
+          "temperature": 35,
+          "ph": 7.49,
+          "salinity": 16.1,
+          "turbidity": 62
+        },
+        {
+          "timestamp": "2026-11-26T09:16:12.026Z",
+          "do": 2.7,
+          "temperature": 33.9,
+          "ph": 7.35,
+          "salinity": 16.1,
+          "turbidity": 60
+        },
+        {
+          "timestamp": "2026-11-26T15:16:12.026Z",
+          "do": 2.2,
+          "temperature": 32.8,
+          "ph": 7.21,
+          "salinity": 16.1,
+          "turbidity": 58
+        },
+        {
+          "timestamp": "2026-11-26T21:16:12.026Z",
+          "do": 2.7,
+          "temperature": 33.9,
+          "ph": 7.35,
+          "salinity": 16.1,
+          "turbidity": 60
+        },
+        {
+          "timestamp": "2026-11-27T03:16:12.026Z",
+          "do": 3.2,
+          "temperature": 35,
+          "ph": 7.49,
+          "salinity": 16.1,
+          "turbidity": 62
+        },
+        {
+          "timestamp": "2026-11-27T09:16:12.026Z",
+          "do": 2.7,
+          "temperature": 33.9,
+          "ph": 7.35,
+          "salinity": 16.1,
+          "turbidity": 60
+        },
+        {
+          "timestamp": "2026-11-27T15:16:12.026Z",
+          "do": 2.2,
+          "temperature": 32.9,
+          "ph": 7.22,
+          "salinity": 16.2,
+          "turbidity": 59
+        },
+        {
+          "timestamp": "2026-11-27T21:16:12.026Z",
+          "do": 2.7,
+          "temperature": 34,
+          "ph": 7.36,
+          "salinity": 16.2,
+          "turbidity": 61
+        },
+        {
+          "timestamp": "2026-11-28T03:16:12.026Z",
+          "do": 3.3,
+          "temperature": 35.1,
+          "ph": 7.5,
+          "salinity": 16.2,
+          "turbidity": 63
+        },
+        {
+          "timestamp": "2026-11-28T09:16:12.026Z",
+          "do": 2.7,
+          "temperature": 34,
+          "ph": 7.36,
+          "salinity": 16.2,
+          "turbidity": 61
+        },
+        {
+          "timestamp": "2026-11-28T15:16:12.026Z",
+          "do": 2.2,
+          "temperature": 33,
+          "ph": 7.24,
+          "salinity": 16.3,
+          "turbidity": 60
+        },
+        {
+          "timestamp": "2026-11-28T21:16:12.026Z",
+          "do": 2.8,
+          "temperature": 34.1,
+          "ph": 7.38,
+          "salinity": 16.3,
+          "turbidity": 62
+        },
+        {
+          "timestamp": "2026-11-29T03:16:12.026Z",
+          "do": 3.3,
+          "temperature": 35.2,
+          "ph": 7.52,
+          "salinity": 16.3,
+          "turbidity": 64
+        },
+        {
+          "timestamp": "2026-11-29T09:16:12.026Z",
+          "do": 2.8,
+          "temperature": 34.1,
+          "ph": 7.38,
+          "salinity": 16.3,
+          "turbidity": 62
+        },
+        {
+          "timestamp": "2026-11-29T15:16:12.026Z",
+          "do": 2.3,
+          "temperature": 33.2,
+          "ph": 7.26,
+          "salinity": 16.5,
+          "turbidity": 62
+        },
+        {
+          "timestamp": "2026-11-29T21:16:12.026Z",
+          "do": 2.9,
+          "temperature": 34.3,
+          "ph": 7.4,
+          "salinity": 16.5,
+          "turbidity": 64
+        },
+        {
+          "timestamp": "2026-11-30T03:16:12.026Z",
+          "do": 3.4,
+          "temperature": 35.4,
+          "ph": 7.54,
+          "salinity": 16.5,
+          "turbidity": 66
+        },
+        {
+          "timestamp": "2026-11-30T09:16:12.026Z",
+          "do": 2.9,
+          "temperature": 34.3,
+          "ph": 7.4,
+          "salinity": 16.5,
+          "turbidity": 64
+        },
+        {
+          "timestamp": "2026-11-30T15:16:12.026Z",
+          "do": 2.5,
+          "temperature": 33.4,
+          "ph": 7.28,
+          "salinity": 16.7,
+          "turbidity": 64
+        },
+        {
+          "timestamp": "2026-11-30T21:16:12.026Z",
+          "do": 3,
+          "temperature": 34.5,
+          "ph": 7.42,
+          "salinity": 16.7,
+          "turbidity": 66
+        },
+        {
+          "timestamp": "2026-12-01T03:16:12.026Z",
+          "do": 3.6,
+          "temperature": 35.6,
+          "ph": 7.56,
+          "salinity": 16.7,
+          "turbidity": 68
+        },
+        {
+          "timestamp": "2026-12-01T09:16:12.026Z",
+          "do": 3,
+          "temperature": 34.5,
+          "ph": 7.42,
+          "salinity": 16.7,
+          "turbidity": 66
+        },
+        {
+          "timestamp": "2026-12-01T15:16:12.026Z",
+          "do": 2.5,
+          "temperature": 33.5,
+          "ph": 7.3,
+          "salinity": 16.8,
+          "turbidity": 65
+        },
+        {
+          "timestamp": "2026-12-01T21:16:12.026Z",
+          "do": 3.1,
+          "temperature": 34.6,
+          "ph": 7.44,
+          "salinity": 16.8,
+          "turbidity": 67
+        },
+        {
+          "timestamp": "2026-12-02T03:16:12.026Z",
+          "do": 3.6,
+          "temperature": 35.7,
+          "ph": 7.58,
+          "salinity": 16.8,
+          "turbidity": 69
+        },
+        {
+          "timestamp": "2026-12-02T09:16:12.026Z",
+          "do": 3.1,
+          "temperature": 34.6,
+          "ph": 7.44,
+          "salinity": 16.8,
+          "turbidity": 67
+        },
+        {
+          "timestamp": "2026-12-02T15:16:12.026Z",
+          "do": 2.6,
+          "temperature": 33.6,
+          "ph": 7.31,
+          "salinity": 16.9,
+          "turbidity": 66
+        },
+        {
+          "timestamp": "2026-12-02T21:16:12.026Z",
+          "do": 3.1,
+          "temperature": 34.7,
+          "ph": 7.45,
+          "salinity": 16.9,
+          "turbidity": 68
+        },
+        {
+          "timestamp": "2026-12-03T03:16:12.026Z",
+          "do": 3.7,
+          "temperature": 35.8,
+          "ph": 7.59,
+          "salinity": 16.9,
+          "turbidity": 70
+        },
+        {
+          "timestamp": "2026-12-03T09:16:12.026Z",
+          "do": 3.1,
+          "temperature": 34.7,
+          "ph": 7.45,
+          "salinity": 16.9,
+          "turbidity": 68
+        },
+        {
+          "timestamp": "2026-12-03T15:16:12.026Z",
+          "do": 2.6,
+          "temperature": 33.6,
+          "ph": 7.31,
+          "salinity": 16.9,
+          "turbidity": 66
+        },
+        {
+          "timestamp": "2026-12-03T21:16:12.026Z",
+          "do": 3.1,
+          "temperature": 34.7,
+          "ph": 7.45,
+          "salinity": 16.9,
+          "turbidity": 68
+        },
+        {
+          "timestamp": "2026-12-04T03:16:12.026Z",
+          "do": 3.7,
+          "temperature": 35.8,
+          "ph": 7.59,
+          "salinity": 16.9,
+          "turbidity": 70
+        },
+        {
+          "timestamp": "2026-12-04T09:16:12.026Z",
+          "do": 3.1,
+          "temperature": 34.7,
+          "ph": 7.45,
+          "salinity": 16.9,
+          "turbidity": 68
+        },
+        {
+          "timestamp": "2026-12-04T15:16:12.026Z",
+          "do": 2.5,
+          "temperature": 33.5,
+          "ph": 7.3,
+          "salinity": 16.8,
+          "turbidity": 65
+        },
+        {
+          "timestamp": "2026-12-04T21:16:12.026Z",
+          "do": 3.1,
+          "temperature": 34.6,
+          "ph": 7.44,
+          "salinity": 16.8,
+          "turbidity": 67
+        },
+        {
+          "timestamp": "2026-12-05T03:16:12.026Z",
+          "do": 3.6,
+          "temperature": 35.7,
+          "ph": 7.58,
+          "salinity": 16.8,
+          "turbidity": 69
+        },
+        {
+          "timestamp": "2026-12-05T09:16:12.026Z",
+          "do": 3.1,
+          "temperature": 34.6,
+          "ph": 7.44,
+          "salinity": 16.8,
+          "turbidity": 67
+        },
+        {
+          "timestamp": "2026-12-05T15:16:12.026Z",
+          "do": 2.5,
+          "temperature": 33.4,
+          "ph": 7.28,
+          "salinity": 16.7,
+          "turbidity": 64
+        },
+        {
+          "timestamp": "2026-12-05T21:16:12.026Z",
+          "do": 3,
+          "temperature": 34.5,
+          "ph": 7.42,
+          "salinity": 16.7,
+          "turbidity": 66
+        },
+        {
+          "timestamp": "2026-12-06T03:16:12.026Z",
+          "do": 3.6,
+          "temperature": 35.6,
+          "ph": 7.56,
+          "salinity": 16.7,
+          "turbidity": 68
+        },
+        {
+          "timestamp": "2026-12-06T09:16:12.026Z",
+          "do": 3,
+          "temperature": 34.5,
+          "ph": 7.42,
+          "salinity": 16.7,
+          "turbidity": 66
+        },
+        {
+          "timestamp": "2026-12-06T15:16:12.026Z",
+          "do": 2.4,
+          "temperature": 33.2,
+          "ph": 7.26,
+          "salinity": 16.5,
+          "turbidity": 62
+        },
+        {
+          "timestamp": "2026-12-06T21:16:12.026Z",
+          "do": 2.9,
+          "temperature": 34.3,
+          "ph": 7.4,
+          "salinity": 16.5,
+          "turbidity": 64
+        },
+        {
+          "timestamp": "2026-12-07T03:16:12.026Z",
+          "do": 3.5,
+          "temperature": 35.4,
+          "ph": 7.54,
+          "salinity": 16.5,
+          "turbidity": 66
+        },
+        {
+          "timestamp": "2026-12-07T09:16:12.026Z",
+          "do": 2.9,
+          "temperature": 34.3,
+          "ph": 7.4,
+          "salinity": 16.5,
+          "turbidity": 64
+        },
+        {
+          "timestamp": "2026-12-07T15:16:12.026Z",
+          "do": 2.2,
+          "temperature": 33,
+          "ph": 7.24,
+          "salinity": 16.3,
+          "turbidity": 60
+        },
+        {
+          "timestamp": "2026-12-07T21:16:12.026Z",
+          "do": 2.8,
+          "temperature": 34.1,
+          "ph": 7.38,
+          "salinity": 16.3,
+          "turbidity": 62
+        },
+        {
+          "timestamp": "2026-12-08T03:16:12.026Z",
+          "do": 3.3,
+          "temperature": 35.2,
+          "ph": 7.52,
+          "salinity": 16.3,
+          "turbidity": 64
+        },
+        {
+          "timestamp": "2026-12-08T09:16:12.026Z",
+          "do": 2.8,
+          "temperature": 34.1,
+          "ph": 7.38,
+          "salinity": 16.3,
+          "turbidity": 62
+        },
+        {
+          "timestamp": "2026-12-08T15:16:12.026Z",
+          "do": 2.2,
+          "temperature": 32.9,
+          "ph": 7.22,
+          "salinity": 16.2,
+          "turbidity": 59
+        },
+        {
+          "timestamp": "2026-12-08T21:16:12.026Z",
+          "do": 2.7,
+          "temperature": 34,
+          "ph": 7.36,
+          "salinity": 16.2,
+          "turbidity": 61
+        },
+        {
+          "timestamp": "2026-12-09T03:16:12.026Z",
+          "do": 3.3,
+          "temperature": 35.1,
+          "ph": 7.5,
+          "salinity": 16.2,
+          "turbidity": 63
+        },
+        {
+          "timestamp": "2026-12-09T09:16:12.026Z",
+          "do": 2.7,
+          "temperature": 34,
+          "ph": 7.36,
+          "salinity": 16.2,
+          "turbidity": 61
+        },
+        {
+          "timestamp": "2026-12-09T15:16:12.026Z",
+          "do": 2.2,
+          "temperature": 32.8,
+          "ph": 7.21,
+          "salinity": 16.1,
+          "turbidity": 58
+        },
+        {
+          "timestamp": "2026-12-09T21:16:12.026Z",
+          "do": 2.7,
+          "temperature": 33.9,
+          "ph": 7.35,
+          "salinity": 16.1,
+          "turbidity": 60
+        },
+        {
+          "timestamp": "2026-12-10T03:16:12.026Z",
+          "do": 3.2,
+          "temperature": 35,
+          "ph": 7.49,
+          "salinity": 16.1,
+          "turbidity": 62
+        },
+        {
+          "timestamp": "2026-12-10T09:16:12.026Z",
+          "do": 2.7,
+          "temperature": 33.9,
+          "ph": 7.35,
+          "salinity": 16.1,
+          "turbidity": 60
+        },
+        {
+          "timestamp": "2026-12-10T15:16:12.026Z",
+          "do": 2.2,
+          "temperature": 32.8,
+          "ph": 7.21,
+          "salinity": 16.1,
+          "turbidity": 58
+        },
+        {
+          "timestamp": "2026-12-10T21:16:12.026Z",
+          "do": 2.7,
+          "temperature": 33.9,
+          "ph": 7.35,
+          "salinity": 16.1,
+          "turbidity": 60
+        },
+        {
+          "timestamp": "2026-12-11T03:16:12.026Z",
+          "do": 3.2,
+          "temperature": 35,
+          "ph": 7.49,
+          "salinity": 16.1,
+          "turbidity": 62
+        },
+        {
+          "timestamp": "2026-12-11T09:16:12.026Z",
+          "do": 2.7,
+          "temperature": 33.9,
+          "ph": 7.35,
+          "salinity": 16.1,
+          "turbidity": 60
+        },
+        {
+          "timestamp": "2026-12-11T15:16:12.026Z",
+          "do": 2.2,
+          "temperature": 32.9,
+          "ph": 7.22,
+          "salinity": 16.2,
+          "turbidity": 59
+        },
+        {
+          "timestamp": "2026-12-11T21:16:12.026Z",
+          "do": 2.7,
+          "temperature": 34,
+          "ph": 7.36,
+          "salinity": 16.2,
+          "turbidity": 61
+        },
+        {
+          "timestamp": "2026-12-12T03:16:12.026Z",
+          "do": 3.3,
+          "temperature": 35.1,
+          "ph": 7.5,
+          "salinity": 16.2,
+          "turbidity": 63
+        },
+        {
+          "timestamp": "2026-12-12T09:16:12.026Z",
+          "do": 2.7,
+          "temperature": 34,
+          "ph": 7.36,
+          "salinity": 16.2,
+          "turbidity": 61
+        },
+        {
+          "timestamp": "2026-12-12T15:16:12.026Z",
+          "do": 2.2,
+          "temperature": 33,
+          "ph": 7.24,
+          "salinity": 16.3,
+          "turbidity": 60
+        },
+        {
+          "timestamp": "2026-12-12T21:16:12.026Z",
+          "do": 2.8,
+          "temperature": 34.1,
+          "ph": 7.38,
+          "salinity": 16.3,
+          "turbidity": 62
+        },
+        {
+          "timestamp": "2026-12-13T03:16:12.026Z",
+          "do": 3.3,
+          "temperature": 35.2,
+          "ph": 7.52,
+          "salinity": 16.3,
+          "turbidity": 64
+        },
+        {
+          "timestamp": "2026-12-13T09:16:12.026Z",
+          "do": 2.8,
+          "temperature": 34.1,
+          "ph": 7.38,
+          "salinity": 16.3,
+          "turbidity": 62
+        },
+        {
+          "timestamp": "2026-12-13T15:16:12.026Z",
+          "do": 2.3,
+          "temperature": 33.2,
+          "ph": 7.26,
+          "salinity": 16.5,
+          "turbidity": 62
+        },
+        {
+          "timestamp": "2026-12-13T21:16:12.026Z",
+          "do": 2.9,
+          "temperature": 34.3,
+          "ph": 7.4,
+          "salinity": 16.5,
+          "turbidity": 64
+        },
+        {
+          "timestamp": "2026-12-14T03:16:12.026Z",
+          "do": 3.4,
+          "temperature": 35.4,
+          "ph": 7.54,
+          "salinity": 16.5,
+          "turbidity": 66
+        },
+        {
+          "timestamp": "2026-12-14T09:16:12.026Z",
+          "do": 2.9,
+          "temperature": 34.3,
+          "ph": 7.4,
+          "salinity": 16.5,
+          "turbidity": 64
+        },
+        {
+          "timestamp": "2026-12-14T15:16:12.026Z",
+          "do": 2.5,
+          "temperature": 33.4,
+          "ph": 7.28,
+          "salinity": 16.7,
+          "turbidity": 64
+        },
+        {
+          "timestamp": "2026-12-14T21:16:12.026Z",
+          "do": 3,
+          "temperature": 34.5,
+          "ph": 7.42,
+          "salinity": 16.7,
+          "turbidity": 66
+        },
+        {
+          "timestamp": "2026-12-15T03:16:12.026Z",
+          "do": 3.6,
+          "temperature": 35.6,
+          "ph": 7.56,
+          "salinity": 16.7,
+          "turbidity": 68
+        },
+        {
+          "timestamp": "2026-12-15T09:16:12.026Z",
+          "do": 3,
+          "temperature": 34.5,
+          "ph": 7.42,
+          "salinity": 16.7,
+          "turbidity": 66
+        },
+        {
+          "timestamp": "2026-12-15T15:16:12.026Z",
+          "do": 2.5,
+          "temperature": 33.5,
+          "ph": 7.3,
+          "salinity": 16.8,
+          "turbidity": 65
+        },
+        {
+          "timestamp": "2026-12-15T21:16:12.026Z",
+          "do": 3.1,
+          "temperature": 34.6,
+          "ph": 7.44,
+          "salinity": 16.8,
+          "turbidity": 67
+        },
+        {
+          "timestamp": "2026-12-16T03:16:12.026Z",
+          "do": 3.6,
+          "temperature": 35.7,
+          "ph": 7.58,
+          "salinity": 16.8,
+          "turbidity": 69
+        },
+        {
+          "timestamp": "2026-12-16T09:16:12.026Z",
+          "do": 3.1,
+          "temperature": 34.6,
+          "ph": 7.44,
+          "salinity": 16.8,
+          "turbidity": 67
+        },
+        {
+          "timestamp": "2026-12-16T16:16:12.026Z",
+          "do": 3.1,
+          "temperature": 34.6,
+          "ph": 7.44,
+          "salinity": 16.6,
+          "turbidity": 65
+        },
+        {
+          "timestamp": "2026-12-16T17:16:12.026Z",
+          "do": 3,
+          "temperature": 34.5,
+          "ph": 7.42,
+          "salinity": 16.5,
+          "turbidity": 66
+        },
+        {
+          "timestamp": "2026-12-16T18:16:12.026Z",
+          "do": 2.9,
+          "temperature": 34.3,
+          "ph": 7.4,
+          "salinity": 16.4,
+          "turbidity": 65
+        },
+        {
+          "timestamp": "2026-12-16T19:16:12.026Z",
+          "do": 2.8,
+          "temperature": 34.1,
+          "ph": 7.38,
+          "salinity": 16.4,
+          "turbidity": 63
+        },
+        {
+          "timestamp": "2026-12-16T20:16:12.026Z",
+          "do": 2.7,
+          "temperature": 34,
+          "ph": 7.36,
+          "salinity": 16.5,
+          "turbidity": 62
+        },
+        {
+          "timestamp": "2026-12-16T21:16:12.026Z",
+          "do": 2.7,
+          "temperature": 33.8,
+          "ph": 7.34,
+          "salinity": 16.6,
+          "turbidity": 63
+        },
+        {
+          "timestamp": "2026-12-16T22:16:12.026Z",
+          "do": 2.6,
+          "temperature": 33.7,
+          "ph": 7.33,
+          "salinity": 16.6,
+          "turbidity": 65
+        },
+        {
+          "timestamp": "2026-12-16T23:16:12.026Z",
+          "do": 2.6,
+          "temperature": 33.7,
+          "ph": 7.32,
+          "salinity": 16.5,
+          "turbidity": 66
+        },
+        {
+          "timestamp": "2026-12-17T00:16:12.026Z",
+          "do": 2.6,
+          "temperature": 33.7,
+          "ph": 7.32,
+          "salinity": 16.4,
+          "turbidity": 65
+        },
+        {
+          "timestamp": "2026-12-17T01:16:12.026Z",
+          "do": 2.6,
+          "temperature": 33.7,
+          "ph": 7.32,
+          "salinity": 16.4,
+          "turbidity": 63
+        },
+        {
+          "timestamp": "2026-12-17T02:16:12.026Z",
+          "do": 2.7,
+          "temperature": 33.8,
+          "ph": 7.33,
+          "salinity": 16.5,
+          "turbidity": 62
+        },
+        {
+          "timestamp": "2026-12-17T03:16:12.026Z",
+          "do": 2.7,
+          "temperature": 33.9,
+          "ph": 7.34,
+          "salinity": 16.6,
+          "turbidity": 62
+        },
+        {
+          "timestamp": "2026-12-17T04:16:12.026Z",
+          "do": 2.8,
+          "temperature": 34,
+          "ph": 7.36,
+          "salinity": 16.6,
+          "turbidity": 64
+        },
+        {
+          "timestamp": "2026-12-17T05:16:12.026Z",
+          "do": 2.8,
+          "temperature": 34.2,
+          "ph": 7.38,
+          "salinity": 16.6,
+          "turbidity": 66
+        },
+        {
+          "timestamp": "2026-12-17T06:16:12.026Z",
+          "do": 2.9,
+          "temperature": 34.3,
+          "ph": 7.4,
+          "salinity": 16.4,
+          "turbidity": 66
+        },
+        {
+          "timestamp": "2026-12-17T07:16:12.026Z",
+          "do": 3,
+          "temperature": 34.4,
+          "ph": 7.42,
+          "salinity": 16.4,
+          "turbidity": 64
+        },
+        {
+          "timestamp": "2026-12-17T08:16:12.026Z",
+          "do": 3,
+          "temperature": 34.6,
+          "ph": 7.44,
+          "salinity": 16.4,
+          "turbidity": 62
+        },
+        {
+          "timestamp": "2026-12-17T09:16:12.026Z",
+          "do": 3.1,
+          "temperature": 34.7,
+          "ph": 7.46,
+          "salinity": 16.6,
+          "turbidity": 62
+        },
+        {
+          "timestamp": "2026-12-17T10:16:12.026Z",
+          "do": 3.1,
+          "temperature": 34.8,
+          "ph": 7.47,
+          "salinity": 16.6,
+          "turbidity": 64
+        },
+        {
+          "timestamp": "2026-12-17T11:16:12.026Z",
+          "do": 3.1,
+          "temperature": 34.8,
+          "ph": 7.48,
+          "salinity": 16.6,
+          "turbidity": 66
+        },
+        {
+          "timestamp": "2026-12-17T12:16:12.026Z",
+          "do": 3.1,
+          "temperature": 34.8,
+          "ph": 7.48,
+          "salinity": 16.5,
+          "turbidity": 66
+        },
+        {
+          "timestamp": "2026-12-17T13:16:12.026Z",
+          "do": 3.1,
+          "temperature": 34.8,
+          "ph": 7.48,
+          "salinity": 16.4,
+          "turbidity": 65
+        },
+        {
+          "timestamp": "2026-12-17T14:16:12.026Z",
+          "do": 3.1,
+          "temperature": 34.7,
+          "ph": 7.47,
+          "salinity": 16.4,
+          "turbidity": 63
+        },
+        {
+          "timestamp": "2026-12-17T15:16:12.026Z",
+          "do": 3,
+          "temperature": 34.6,
+          "ph": 7.46,
+          "salinity": 16.5,
+          "turbidity": 62
+        }
+      ],
+      "manualTests": [
+        {
+          "id": "MT-P3-1",
+          "pondId": "POND-003",
+          "testDate": "2026-12-15",
+          "submittedAt": "2026-12-15T15:16:12.026Z",
+          "ammonia": 0.32,
+          "nitrite": 0.65,
+          "nitrate": 31,
+          "alkalinity": 92
+        }
+      ],
+      "ranges": {
+        "do": {
+          "min": 4.5,
+          "max": 8.5,
+          "warningLow": 4,
+          "warningHigh": 9.5,
+          "criticalLow": 3.2,
+          "criticalHigh": 11,
+          "unit": "mg/L"
+        },
+        "temperature": {
+          "min": 26,
+          "max": 31.5,
+          "warningLow": 24,
+          "warningHigh": 33,
+          "criticalLow": 21,
+          "criticalHigh": 34,
+          "unit": "°C"
+        },
+        "ph": {
+          "min": 7.5,
+          "max": 8.5,
+          "warningLow": 7.2,
+          "warningHigh": 8.8,
+          "criticalLow": 6.8,
+          "criticalHigh": 9.2,
+          "unit": "pH"
+        },
+        "salinity": {
+          "min": 14,
+          "max": 25,
+          "warningLow": 11,
+          "warningHigh": 29,
+          "criticalLow": 8,
+          "criticalHigh": 34,
+          "unit": "ppt"
+        },
+        "turbidity": {
+          "min": 20,
+          "max": 45,
+          "warningLow": 15,
+          "warningHigh": 60,
+          "criticalLow": 10,
+          "criticalHigh": 80,
+          "unit": "NTU"
+        },
+        "ammonia": {
+          "min": 0,
+          "max": 0.1,
+          "warningLow": 0,
+          "warningHigh": 0.25,
+          "criticalLow": 0,
+          "criticalHigh": 0.5,
+          "unit": "mg/L"
+        },
+        "nitrite": {
+          "min": 0,
+          "max": 0.25,
+          "warningLow": 0,
+          "warningHigh": 0.5,
+          "criticalLow": 0,
+          "criticalHigh": 1,
+          "unit": "mg/L"
+        },
+        "nitrate": {
+          "min": 0,
+          "max": 25,
+          "warningLow": 0,
+          "warningHigh": 40,
+          "criticalLow": 0,
+          "criticalHigh": 60,
+          "unit": "mg/L"
+        },
+        "alkalinity": {
+          "min": 100,
+          "max": 160,
+          "warningLow": 85,
+          "warningHigh": 185,
+          "criticalLow": 65,
+          "criticalHigh": 215,
+          "unit": "mg/L"
+        }
+      }
+    }
+  ],
+  "contacts": [
+    {
+      "id": "WRK-001",
+      "name": "Ramesh Naidu",
+      "mobile": "+91 98480 23145",
+      "assignedPondIds": [
+        "POND-001",
+        "POND-002",
+        "POND-003"
+      ],
+      "role": "Farm Supervisor"
+    },
+    {
+      "id": "WRK-002",
+      "name": "Suresh Babu",
+      "mobile": "+91 99124 67810",
+      "assignedPondIds": [
+        "POND-001",
+        "POND-003"
+      ],
+      "role": "Night Aeration Operator"
+    },
+    {
+      "id": "WRK-003",
+      "name": "Kiran Kumar",
+      "mobile": "+91 94401 55209",
+      "assignedPondIds": [
+        "POND-002",
+        "POND-003"
+      ],
+      "role": "Water Quality Technician"
+    }
+  ],
+  "alertHistory": [
+    {
+      "id": "ALT-1006",
+      "pondId": "POND-003",
+      "pondName": "Pond C3 — South Basin",
+      "alertType": "Voice Call",
+      "parameter": "do",
+      "parameterLabel": "Dissolved Oxygen (DO)",
+      "value": 2.9,
+      "unit": "mg/L",
+      "severity": "Critical",
+      "timestamp": "2026-12-17T14:58:12.026Z",
+      "date": "2026-12-17",
+      "time": "14:58:12",
+      "contactName": "Ramesh Naidu",
+      "mobile": "+91 98480 23145",
+      "callStatus": "Answered",
+      "language": "Telugu",
+      "simulated": true
+    },
+    {
+      "id": "ALT-1005",
+      "pondId": "POND-003",
+      "pondName": "Pond C3 — South Basin",
+      "alertType": "Voice Call",
+      "parameter": "do",
+      "parameterLabel": "Dissolved Oxygen (DO)",
+      "value": 2.9,
+      "unit": "mg/L",
+      "severity": "Critical",
+      "timestamp": "2026-12-17T14:58:12.026Z",
+      "date": "2026-12-17",
+      "time": "14:58:12",
+      "contactName": "Suresh Babu",
+      "mobile": "+91 99124 67810",
+      "callStatus": "Missed",
+      "language": "Telugu",
+      "simulated": true
+    },
+    {
+      "id": "ALT-1004",
+      "pondId": "POND-003",
+      "pondName": "Pond C3 — South Basin",
+      "alertType": "Voice Call",
+      "parameter": "temperature",
+      "parameterLabel": "Temperature",
+      "value": 34.3,
+      "unit": "°C",
+      "severity": "Critical",
+      "timestamp": "2026-12-17T13:41:12.026Z",
+      "date": "2026-12-17",
+      "time": "13:41:12",
+      "contactName": "Kiran Kumar",
+      "mobile": "+91 94401 55209",
+      "callStatus": "Unreachable",
+      "language": "Telugu",
+      "simulated": true
+    },
+    {
+      "id": "ALT-1003",
+      "pondId": "POND-002",
+      "pondName": "Pond B2 — Creek Side",
+      "alertType": "SMS",
+      "parameter": "ammonia",
+      "parameterLabel": "Ammonia",
+      "value": 0.28,
+      "unit": "mg/L",
+      "severity": "Warning",
+      "timestamp": "2026-12-17T09:16:12.026Z",
+      "date": "2026-12-17",
+      "time": "09:16:12",
+      "contactName": "Kiran Kumar",
+      "mobile": "+91 94401 55209",
+      "callStatus": "SMS Delivered",
+      "language": "Telugu",
+      "simulated": true
+    },
+    {
+      "id": "ALT-1002",
+      "pondId": "POND-002",
+      "pondName": "Pond B2 — Creek Side",
+      "alertType": "SMS",
+      "parameter": "do",
+      "parameterLabel": "Dissolved Oxygen (DO)",
+      "value": 4,
+      "unit": "mg/L",
+      "severity": "Warning",
+      "timestamp": "2026-12-17T01:16:12.026Z",
+      "date": "2026-12-17",
+      "time": "01:16:12",
+      "contactName": "Ramesh Naidu",
+      "mobile": "+91 98480 23145",
+      "callStatus": "SMS Delivered",
+      "language": "Telugu",
+      "simulated": true
+    },
+    {
+      "id": "ALT-1001",
+      "pondId": "POND-001",
+      "pondName": "Pond A1 — East Block",
+      "alertType": "Voice Call",
+      "parameter": "ph",
+      "parameterLabel": "pH",
+      "value": 9.3,
+      "unit": "pH",
+      "severity": "Critical",
+      "timestamp": "2026-12-16T01:16:12.026Z",
+      "date": "2026-12-16",
+      "time": "01:16:12",
+      "contactName": "Suresh Babu",
+      "mobile": "+91 99124 67810",
+      "callStatus": "Answered",
+      "language": "Telugu",
+      "simulated": true
+    }
+  ],
+  "settings": {
+    "language": "English",
+    "companyName": "Coastal Aqua Farms Pvt. Ltd.",
+    "farmName": "Kakinada North Shrimp Cluster",
+    "farmLocation": "East Godavari District, Andhra Pradesh",
+    "waterSource": "Tidal Brackish Creek + Settling Reservoir",
+    "registeredMobile": "+91 98480 23145",
+    "smsEnabled": true,
+    "voiceCallEnabled": true,
+    "escalationWaitSeconds": 45,
+    "consecutiveReadingsRequired": 2,
+    "alertCooldownMinutes": 15,
+    "defaultPondId": "POND-001"
+  }
+}

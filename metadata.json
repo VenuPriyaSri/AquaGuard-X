@@ -1,0 +1,6 @@
+{
+  "name": "AQUAGUARD X",
+  "description": "Smart Shrimp Pond Monitoring & Management System for water quality tracking, sensor telemetry, manual water testing, pond health analysis, alerts, and predictive forecasting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
