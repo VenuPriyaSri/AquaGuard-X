@@ -24,17 +24,17 @@ export const SettingsPage: React.FC = () => {
   };
 
   return (
-    <div className="space-y-6 max-w-3xl">
-      <div className="pb-5 border-b border-slate-200">
-        <h1 className="text-2xl font-bold text-[#102A43] tracking-tight">Settings</h1>
-        <p className="mt-1 text-sm text-slate-600">
+    <div className="space-y-4 sm:space-y-6 max-w-3xl">
+      <div className="pb-4 sm:pb-5 border-b border-slate-200">
+        <h1 className="text-xl sm:text-2xl font-bold text-[#102A43] tracking-tight">Settings</h1>
+        <p className="mt-0.5 sm:mt-1 text-xs sm:text-sm text-slate-600">
           Configure voice alert language, company and farm profile, notification rules, and default pond.
         </p>
       </div>
 
-      <form onSubmit={handleSubmit} className="space-y-6">
-        <div className="p-5 bg-white border border-slate-200 rounded-lg space-y-4">
-          <h2 className="text-base font-semibold text-[#102A43]">Language & Default Pond</h2>
+      <form onSubmit={handleSubmit} className="space-y-4 sm:space-y-6">
+        <div className="p-3.5 sm:p-5 bg-white border border-slate-200 rounded-xl space-y-3.5 sm:space-y-4">
+          <h2 className="text-sm sm:text-base font-semibold text-[#102A43]">Language & Default Pond</h2>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div>
@@ -79,8 +79,8 @@ export const SettingsPage: React.FC = () => {
           </div>
         </div>
 
-        <div className="p-5 bg-white border border-slate-200 rounded-lg space-y-4">
-          <h2 className="text-base font-semibold text-[#102A43]">Farmer, Company & Farm Details</h2>
+        <div className="p-3.5 sm:p-5 bg-white border border-slate-200 rounded-xl space-y-3.5 sm:space-y-4">
+          <h2 className="text-sm sm:text-base font-semibold text-[#102A43]">Farmer, Company & Farm Details</h2>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div>
@@ -182,8 +182,8 @@ export const SettingsPage: React.FC = () => {
           </div>
         </div>
 
-        <div className="p-5 bg-white border border-slate-200 rounded-lg space-y-4">
-          <h2 className="text-base font-semibold text-[#102A43]">Notification Preferences</h2>
+        <div className="p-3.5 sm:p-5 bg-white border border-slate-200 rounded-xl space-y-3.5 sm:space-y-4">
+          <h2 className="text-sm sm:text-base font-semibold text-[#102A43]">Notification Preferences</h2>
 
           <div className="flex flex-col sm:flex-row gap-4">
             <label className="flex items-center gap-2 text-sm text-[#102A43] cursor-pointer">

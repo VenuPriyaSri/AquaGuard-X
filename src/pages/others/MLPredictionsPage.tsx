@@ -29,11 +29,11 @@ export const MLPredictionsPage: React.FC = () => {
   const activeRange = selectedPond.ranges[selectedParam];
 
   return (
-    <div className="space-y-6">
-      <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 pb-5 border-b border-slate-200">
+    <div className="space-y-4 sm:space-y-6">
+      <div className="flex flex-col md:flex-row md:items-end justify-between gap-3 sm:gap-4 pb-4 sm:pb-5 border-b border-slate-200">
         <div>
-          <h1 className="text-2xl font-bold text-[#102A43] tracking-tight">ML Predictions</h1>
-          <p className="mt-1 text-sm text-slate-600">
+          <h1 className="text-xl sm:text-2xl font-bold text-[#102A43] tracking-tight">ML Predictions</h1>
+          <p className="mt-0.5 sm:mt-1 text-xs sm:text-sm text-slate-600">
             Short-term water quality forecasts for {selectedPond.name} across 1h, 3h, 6h, 12h, and 24h horizons.
           </p>
         </div>
@@ -41,7 +41,7 @@ export const MLPredictionsPage: React.FC = () => {
         <div className="w-full md:w-72">
           <label
             htmlFor="ml-pond-select"
-            className="block text-xs font-medium text-slate-600 mb-1.5"
+            className="block text-[11px] sm:text-xs font-medium text-slate-600 mb-1 sm:mb-1.5"
           >
             Select Pond
           </label>
@@ -49,7 +49,7 @@ export const MLPredictionsPage: React.FC = () => {
             id="ml-pond-select"
             value={selectedPond.id}
             onChange={(e) => setSelectedPondId(e.target.value)}
-            className="w-full h-10 px-3 bg-white border border-slate-300 rounded-md text-sm font-medium text-[#102A43] focus:outline-none focus:ring-2 focus:ring-[#0D9488]"
+            className="w-full h-9 sm:h-10 px-2.5 sm:px-3 bg-white border border-slate-300 rounded-md text-xs sm:text-sm font-medium text-[#102A43] focus:outline-none focus:ring-2 focus:ring-[#0D9488]"
           >
             {state.ponds.map((p) => (
               <option key={p.id} value={p.id}>
@@ -61,7 +61,7 @@ export const MLPredictionsPage: React.FC = () => {
       </div>
 
       {/* Replaceable Model Architecture Notice */}
-      <div className="p-4 bg-slate-50 border border-slate-200 rounded-lg text-xs text-slate-700">
+      <div className="p-3 sm:p-4 bg-slate-50 border border-slate-200 rounded-xl text-[11px] sm:text-xs text-slate-700">
         <span className="font-semibold text-[#102A43]">
           Forecasting Engine ({activeForecastingModel.modelName}):
         </span>{' '}
@@ -69,13 +69,13 @@ export const MLPredictionsPage: React.FC = () => {
       </div>
 
       {/* Prediction Graph */}
-      <section className="p-5 bg-white border border-slate-200 rounded-lg space-y-4">
-        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+      <section className="p-3.5 sm:p-5 bg-white border border-slate-200 rounded-xl shadow-xs space-y-3 sm:space-y-4">
+        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 sm:gap-3">
           <div>
-            <h2 className="text-base font-semibold text-[#102A43]">
+            <h2 className="text-sm sm:text-base font-semibold text-[#102A43]">
               24-Hour Trajectory Forecast — {activeMeta.label} ({activeRange.unit})
             </h2>
-            <p className="text-xs text-slate-500">
+            <p className="text-[11px] sm:text-xs text-slate-500">
               Trend: {activePrediction.trend} · Risk: {activePrediction.risk} ·{' '}
               {activePrediction.expectedTimeWindow}
             </p>
@@ -85,7 +85,7 @@ export const MLPredictionsPage: React.FC = () => {
             aria-label="Select parameter for forecast chart"
             value={selectedParam}
             onChange={(e) => setSelectedParam(e.target.value as ParameterKey)}
-            className="h-9 px-3 bg-white border border-slate-300 rounded-md text-xs font-semibold text-[#102A43]"
+            className="h-9 px-2.5 sm:px-3 bg-white border border-slate-300 rounded-md text-xs font-semibold text-[#102A43] self-start sm:self-auto"
           >
             {PARAMETER_ORDER.map((k) => (
               <option key={k} value={k}>
@@ -96,34 +96,38 @@ export const MLPredictionsPage: React.FC = () => {
         </div>
 
         {activePrediction.horizons.length === 0 ? (
-          <div className="h-64 flex items-center justify-center bg-slate-50 border border-slate-200 rounded-md text-sm text-slate-600 px-4 text-center">
+          <div className="h-52 sm:h-64 flex items-center justify-center bg-slate-50 border border-slate-200 rounded-lg text-xs sm:text-sm text-slate-600 px-4 text-center">
             No manual test baseline available for {activeMeta.label}. Submit a manual test to generate trend projections.
           </div>
         ) : (
-          <div className="h-72 w-full">
+          <div className="h-56 sm:h-72 w-full">
             <ResponsiveContainer width="100%" height="100%">
               <LineChart
                 data={activePrediction.horizons}
-                margin={{ top: 10, right: 20, left: 0, bottom: 8 }}
+                margin={{ top: 10, right: 16, left: -8, bottom: 4 }}
               >
-                <CartesianGrid strokeDasharray="3 3" stroke="#E2E8F0" />
+                <CartesianGrid vertical={false} strokeDasharray="3 3" stroke="#E2E8F0" />
                 <XAxis
                   dataKey="horizonLabel"
-                  tick={{ fontSize: 12, fill: '#475569' }}
-                  stroke="#CBD5E1"
+                  tick={{ fontSize: 11, fill: '#475569' }}
+                  tickLine={false}
+                  axisLine={{ stroke: '#E2E8F0' }}
                 />
                 <YAxis
-                  tick={{ fontSize: 11, fill: '#64748B' }}
-                  stroke="#CBD5E1"
-                  width={48}
+                  tick={{ fontSize: 10, fill: '#64748B' }}
+                  tickLine={false}
+                  axisLine={false}
+                  width={42}
                   domain={['auto', 'auto']}
                 />
                 <Tooltip
+                  cursor={{ stroke: '#94A3B8', strokeWidth: 1, strokeDasharray: '4 4' }}
                   contentStyle={{
-                    backgroundColor: '#FFFFFF',
+                    backgroundColor: 'rgba(255, 255, 255, 0.96)',
                     border: '1px solid #E2E8F0',
-                    borderRadius: '6px',
+                    borderRadius: '8px',
                     fontSize: '12px',
+                    boxShadow: '0 4px 6px -1px rgb(0 0 0 / 0.1)',
                   }}
                   formatter={(v) => [
                     `${v ?? ''} ${activeRange.unit}`,
@@ -134,14 +138,14 @@ export const MLPredictionsPage: React.FC = () => {
                   y={activeRange.max}
                   stroke="#D97706"
                   strokeDasharray="4 4"
-                  label={{ value: 'Safe Max', fontSize: 10, fill: '#D97706', position: 'right' }}
+                  label={{ value: 'Max', fontSize: 10, fill: '#D97706', position: 'insideTopRight' }}
                 />
                 {activeRange.min > 0 && (
                   <ReferenceLine
                     y={activeRange.min}
                     stroke="#D97706"
                     strokeDasharray="4 4"
-                    label={{ value: 'Safe Min', fontSize: 10, fill: '#D97706', position: 'right' }}
+                    label={{ value: 'Min', fontSize: 10, fill: '#D97706', position: 'insideBottomRight' }}
                   />
                 )}
                 <Line
@@ -149,7 +153,8 @@ export const MLPredictionsPage: React.FC = () => {
                   dataKey="predictedValue"
                   stroke="#0D9488"
                   strokeWidth={2.5}
-                  dot={{ r: 4, fill: '#102A43' }}
+                  dot={{ r: 3.5, fill: '#102A43', stroke: '#FFFFFF', strokeWidth: 1.5 }}
+                  activeDot={{ r: 5, fill: '#0D9488', stroke: '#FFFFFF', strokeWidth: 2 }}
                   isAnimationActive={false}
                 />
               </LineChart>
@@ -159,9 +164,9 @@ export const MLPredictionsPage: React.FC = () => {
       </section>
 
       {/* All 9 Parameters Forecast Table */}
-      <section className="bg-white border border-slate-200 rounded-lg overflow-hidden">
-        <div className="px-5 py-4 border-b border-slate-200">
-          <h2 className="text-base font-semibold text-[#102A43]">
+      <section className="bg-white border border-slate-200 rounded-xl overflow-hidden">
+        <div className="px-3.5 py-3 sm:px-5 sm:py-4 border-b border-slate-200">
+          <h2 className="text-sm sm:text-base font-semibold text-[#102A43]">
             Parameter Forecast Matrix (1h – 24h)
           </h2>
         </div>

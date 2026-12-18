@@ -8,7 +8,7 @@ export const BrandLogo: React.FC<BrandLogoProps> = ({ variant = 'dark' }) => {
   const isLightText = variant === 'light';
 
   return (
-    <div className="flex items-center gap-2.5 whitespace-nowrap shrink-0 select-none">
+    <div className="flex items-center gap-2 sm:gap-2.5 whitespace-nowrap shrink-0 select-none">
       <svg
         width="32"
         height="32"
@@ -16,7 +16,7 @@ export const BrandLogo: React.FC<BrandLogoProps> = ({ variant = 'dark' }) => {
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
         aria-hidden="true"
-        className="shrink-0"
+        className="w-7 h-7 sm:w-8 sm:h-8 shrink-0"
       >
         <rect
           width="32"
@@ -38,7 +38,7 @@ export const BrandLogo: React.FC<BrandLogoProps> = ({ variant = 'dark' }) => {
         />
       </svg>
       <span
-        className={`text-lg font-bold tracking-tight ${
+        className={`text-base sm:text-lg font-bold tracking-tight ${
           isLightText ? 'text-white' : 'text-[#102A43]'
         }`}
       >

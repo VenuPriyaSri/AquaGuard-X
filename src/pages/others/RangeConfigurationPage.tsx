@@ -44,13 +44,13 @@ export const RangeConfigurationPage: React.FC = () => {
   };
 
   return (
-    <div className="space-y-6">
-      <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 pb-5 border-b border-slate-200">
+    <div className="space-y-4 sm:space-y-6">
+      <div className="flex flex-col md:flex-row md:items-end justify-between gap-3 sm:gap-4 pb-4 sm:pb-5 border-b border-slate-200">
         <div>
-          <h1 className="text-2xl font-bold text-[#102A43] tracking-tight">
+          <h1 className="text-xl sm:text-2xl font-bold text-[#102A43] tracking-tight">
             Sensor Range Configuration
           </h1>
-          <p className="mt-1 text-sm text-slate-600">
+          <p className="mt-0.5 sm:mt-1 text-xs sm:text-sm text-slate-600">
             Configure acceptable, warning, and critical thresholds per pond for all 9 water quality parameters.
           </p>
         </div>
@@ -77,7 +77,7 @@ export const RangeConfigurationPage: React.FC = () => {
         </div>
       </div>
 
-      <div className="p-4 bg-slate-50 border border-slate-200 rounded-lg text-xs text-slate-700">
+      <div className="p-3 sm:p-4 bg-slate-50 border border-slate-200 rounded-xl text-[11px] sm:text-xs text-slate-700">
         Starting ranges reflect general shrimp aquaculture guidelines and remain fully editable per pond. Please verify thresholds with an aquaculture specialist for your stocking density and salinity conditions.
       </div>
 

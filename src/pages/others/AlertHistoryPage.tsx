@@ -46,11 +46,11 @@ export const AlertHistoryPage: React.FC = () => {
   }, [filteredAlerts]);
 
   return (
-    <div className="space-y-6">
-      <div className="pb-5 border-b border-slate-200 flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+    <div className="space-y-4 sm:space-y-6">
+      <div className="pb-4 sm:pb-5 border-b border-slate-200 flex flex-col sm:flex-row sm:items-end justify-between gap-3 sm:gap-4">
         <div>
-          <h1 className="text-2xl font-bold text-[#102A43] tracking-tight">Alert History & Logs</h1>
-          <p className="mt-1 text-sm text-slate-600">
+          <h1 className="text-xl sm:text-2xl font-bold text-[#102A43] tracking-tight">Alert History & Logs</h1>
+          <p className="mt-0.5 sm:mt-1 text-xs sm:text-sm text-slate-600">
             Persistent record of pond alerts, automated voice call outcomes, and pond activity logs.
           </p>
         </div>
@@ -99,7 +99,7 @@ export const AlertHistoryPage: React.FC = () => {
           </div>
 
           {/* Filters */}
-          <div className="p-4 bg-slate-50 border border-slate-200 rounded-lg grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3">
+          <div className="p-3 sm:p-4 bg-slate-50 border border-slate-200 rounded-xl grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-5 gap-2.5 sm:gap-3">
             <div>
               <label htmlFor="ah-pond" className="block text-xs font-medium text-slate-600 mb-1">
                 Pond
@@ -267,7 +267,7 @@ export const AlertHistoryPage: React.FC = () => {
         </>
       ) : (
         <>
-          <div className="p-4 bg-slate-50 border border-slate-200 rounded-lg grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+          <div className="p-3 sm:p-4 bg-slate-50 border border-slate-200 rounded-xl grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-4 gap-2.5 sm:gap-3">
             <div>
               <label htmlFor="log-pond" className="block text-xs font-medium text-slate-600 mb-1">
                 Pond

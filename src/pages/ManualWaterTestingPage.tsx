@@ -76,21 +76,21 @@ export const ManualWaterTestingPage: React.FC = () => {
   };
 
   return (
-    <div className="space-y-6">
-      <div className="pb-5 border-b border-slate-200">
-        <h1 className="text-2xl font-bold text-[#102A43] tracking-tight">Manual Water Testing</h1>
-        <p className="mt-1 text-sm text-slate-600">
+    <div className="space-y-4 sm:space-y-6">
+      <div className="pb-4 sm:pb-5 border-b border-slate-200">
+        <h1 className="text-xl sm:text-2xl font-bold text-[#102A43] tracking-tight">Manual Water Testing</h1>
+        <p className="mt-0.5 sm:mt-1 text-xs sm:text-sm text-slate-600">
           Enter manual lab or field test kit results. Submitted values remain fixed until a new test is saved.
         </p>
       </div>
 
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+      <div className="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-6 items-start">
         {/* Manual Entry Form */}
         <form
           onSubmit={handleSubmit}
-          className="lg:col-span-5 p-5 bg-white border border-slate-200 rounded-lg space-y-4"
+          className="lg:col-span-5 p-3.5 sm:p-5 bg-white border border-slate-200 rounded-xl space-y-3.5 sm:space-y-4"
         >
-          <h2 className="text-base font-semibold text-[#102A43]">Record New Test Results</h2>
+          <h2 className="text-sm sm:text-base font-semibold text-[#102A43]">Record New Test Results</h2>
 
           <div>
             <label htmlFor="manual-pond" className="block text-xs font-medium text-slate-600 mb-1">
@@ -124,7 +124,7 @@ export const ManualWaterTestingPage: React.FC = () => {
             />
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div className="grid grid-cols-2 gap-2.5 sm:gap-4">
             <div>
               <label htmlFor="manual-ammonia" className="block text-xs font-medium text-slate-600 mb-1">
                 Ammonia (mg/L)
@@ -206,14 +206,14 @@ export const ManualWaterTestingPage: React.FC = () => {
         </form>
 
         {/* Latest Submitted Values & History */}
-        <div className="lg:col-span-7 space-y-6">
-          <div className="p-5 bg-white border border-slate-200 rounded-lg">
-            <div className="flex flex-wrap items-center justify-between gap-2 mb-4">
-              <h2 className="text-base font-semibold text-[#102A43]">
+        <div className="lg:col-span-7 space-y-4 sm:space-y-6">
+          <div className="p-3.5 sm:p-5 bg-white border border-slate-200 rounded-xl">
+            <div className="flex flex-wrap items-center justify-between gap-2 mb-3 sm:mb-4">
+              <h2 className="text-sm sm:text-base font-semibold text-[#102A43]">
                 Latest Submitted Results — {activePond.name}
               </h2>
               {latestTest ? (
-                <span className="text-xs text-slate-500 tabular-nums">
+                <span className="text-[11px] sm:text-xs text-slate-500 tabular-nums">
                   Test Date: {latestTest.testDate}
                 </span>
               ) : (
@@ -222,27 +222,27 @@ export const ManualWaterTestingPage: React.FC = () => {
             </div>
 
             {!latestTest ? (
-              <div className="p-6 bg-slate-50 border border-slate-200 rounded-md text-center">
-                <p className="text-sm font-semibold text-[#102A43]">Testing Required</p>
-                <p className="mt-1 text-xs text-slate-600">
+              <div className="p-4 sm:p-6 bg-slate-50 border border-slate-200 rounded-lg text-center">
+                <p className="text-xs sm:text-sm font-semibold text-[#102A43]">Testing Required</p>
+                <p className="mt-1 text-[11px] sm:text-xs text-slate-600">
                   No manual water test has been submitted for {activePond.name} yet. Enter Ammonia,
                   Nitrite, Nitrate, and Alkalinity values to complete pond health analysis.
                 </p>
               </div>
             ) : (
-              <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
+              <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 sm:gap-3">
                 {(['ammonia', 'nitrite', 'nitrate', 'alkalinity'] as const).map((k) => {
                   const meta = PARAMETER_METADATA[k];
                   const val = latestTest[k];
                   const status = evaluateParameterValue(k, val, activePond.ranges[k]);
                   return (
-                    <div key={k} className="p-3 bg-slate-50 border border-slate-200 rounded-md">
-                      <div className="text-xs text-slate-500">{meta.label}</div>
-                      <div className="mt-1 text-lg font-bold text-[#102A43] font-mono-num">
+                    <div key={k} className="p-2.5 sm:p-3 bg-slate-50 border border-slate-200 rounded-lg">
+                      <div className="text-[11px] sm:text-xs text-slate-500">{meta.label}</div>
+                      <div className="mt-0.5 sm:mt-1 text-base sm:text-lg font-bold text-[#102A43] font-mono-num">
                         {val.toFixed(meta.decimals)}{' '}
-                        <span className="text-xs font-normal text-slate-500">{meta.unit}</span>
+                        <span className="text-[10px] sm:text-xs font-normal text-slate-500">{meta.unit}</span>
                       </div>
-                      <div className="mt-1.5">
+                      <div className="mt-1 sm:mt-1.5">
                         <StatusLabel status={status} compact />
                       </div>
                     </div>
@@ -252,9 +252,9 @@ export const ManualWaterTestingPage: React.FC = () => {
             )}
           </div>
 
-          <div className="bg-white border border-slate-200 rounded-lg overflow-hidden">
-            <div className="px-5 py-4 border-b border-slate-200">
-              <h2 className="text-base font-semibold text-[#102A43]">Previous Test History</h2>
+          <div className="bg-white border border-slate-200 rounded-xl overflow-hidden">
+            <div className="px-3.5 py-3 sm:px-5 sm:py-4 border-b border-slate-200">
+              <h2 className="text-sm sm:text-base font-semibold text-[#102A43]">Previous Test History</h2>
             </div>
 
             {activePond.manualTests.length === 0 ? (

@@ -99,11 +99,11 @@ export const AlertCallsPage: React.FC = () => {
   };
 
   return (
-    <div className="space-y-6">
-      <div className="pb-5 border-b border-slate-200 flex flex-col md:flex-row md:items-end justify-between gap-4">
+    <div className="space-y-4 sm:space-y-6">
+      <div className="pb-4 sm:pb-5 border-b border-slate-200 flex flex-col md:flex-row md:items-end justify-between gap-3 sm:gap-4">
         <div>
-          <h1 className="text-2xl font-bold text-[#102A43] tracking-tight">Alert Calls</h1>
-          <p className="mt-1 text-sm text-slate-600">
+          <h1 className="text-xl sm:text-2xl font-bold text-[#102A43] tracking-tight">Alert Calls</h1>
+          <p className="mt-0.5 sm:mt-1 text-xs sm:text-sm text-slate-600">
             Manage worker notification contacts and automated SMS-to-voice emergency call escalation.
           </p>
         </div>
@@ -128,20 +128,20 @@ export const AlertCallsPage: React.FC = () => {
       </div>
 
       {/* Telephony Provider Notice */}
-      <div className="p-4 bg-slate-50 border border-slate-200 rounded-lg text-xs text-slate-700">
+      <div className="p-3 sm:p-4 bg-slate-50 border border-slate-200 rounded-xl text-[11px] sm:text-xs text-slate-700">
         <span className="font-semibold text-[#102A43]">Telephony Integration Status:</span> Real
         automated phone calls and SMS require a connected telephony provider (such as Twilio or
         Exotel). Until configured, all call dispatch events below are clearly marked as{' '}
         <span className="font-semibold">Simulated</span>.
       </div>
 
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+      <div className="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-6 items-start">
         {/* Add / Edit Contact Form */}
         <form
           onSubmit={handleContactSubmit}
-          className="lg:col-span-5 p-5 bg-white border border-slate-200 rounded-lg space-y-4"
+          className="lg:col-span-5 p-3.5 sm:p-5 bg-white border border-slate-200 rounded-xl space-y-3.5 sm:space-y-4"
         >
-          <h2 className="text-base font-semibold text-[#102A43]">
+          <h2 className="text-sm sm:text-base font-semibold text-[#102A43]">
             {editingId ? 'Edit Worker Contact' : 'Add Worker Contact'}
           </h2>
 
@@ -229,17 +229,17 @@ export const AlertCallsPage: React.FC = () => {
         </form>
 
         {/* Registered Contacts & Escalation Workflow */}
-        <div className="lg:col-span-7 space-y-6">
-          <div className="bg-white border border-slate-200 rounded-lg overflow-hidden">
-            <div className="px-5 py-4 border-b border-slate-200 flex items-center justify-between">
-              <h2 className="text-base font-semibold text-[#102A43]">Registered Workers</h2>
+        <div className="lg:col-span-7 space-y-4 sm:space-y-6">
+          <div className="bg-white border border-slate-200 rounded-xl overflow-hidden">
+            <div className="px-3.5 py-3 sm:px-5 sm:py-4 border-b border-slate-200 flex items-center justify-between">
+              <h2 className="text-sm sm:text-base font-semibold text-[#102A43]">Registered Workers</h2>
               <span className="text-xs text-slate-500 tabular-nums">
                 {state.contacts.length} contacts
               </span>
             </div>
 
             {state.contacts.length === 0 ? (
-              <div className="p-6 text-sm text-slate-500 text-center">
+              <div className="p-5 sm:p-6 text-xs sm:text-sm text-slate-500 text-center">
                 No worker contacts configured. Add a contact to receive critical pond alerts.
               </div>
             ) : (
@@ -251,7 +251,7 @@ export const AlertCallsPage: React.FC = () => {
                   return (
                     <div
                       key={contact.id}
-                      className="px-5 py-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-3"
+                      className="px-3.5 py-3 sm:px-5 sm:py-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 sm:gap-3"
                     >
                       <div>
                         <div className="text-sm font-semibold text-[#102A43]">
@@ -296,10 +296,10 @@ export const AlertCallsPage: React.FC = () => {
           </div>
 
           {/* Escalation Simulation & Voice Script Preview */}
-          <div className="p-5 bg-white border border-slate-200 rounded-lg space-y-4">
+          <div className="p-3.5 sm:p-5 bg-white border border-slate-200 rounded-xl space-y-3.5 sm:space-y-4">
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
               <div>
-                <h2 className="text-base font-semibold text-[#102A43]">
+                <h2 className="text-sm sm:text-base font-semibold text-[#102A43]">
                   Automated Call Escalation Workflow (Simulated)
                 </h2>
                 <p className="text-xs text-slate-500">

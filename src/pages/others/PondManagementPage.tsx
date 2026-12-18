@@ -93,21 +93,21 @@ export const PondManagementPage: React.FC = () => {
   };
 
   return (
-    <div className="space-y-6">
-      <div className="pb-5 border-b border-slate-200">
-        <h1 className="text-2xl font-bold text-[#102A43] tracking-tight">Pond Management</h1>
-        <p className="mt-1 text-sm text-slate-600">
+    <div className="space-y-4 sm:space-y-6">
+      <div className="pb-4 sm:pb-5 border-b border-slate-200">
+        <h1 className="text-xl sm:text-2xl font-bold text-[#102A43] tracking-tight">Pond Management</h1>
+        <p className="mt-0.5 sm:mt-1 text-xs sm:text-sm text-slate-600">
           Add, edit, or remove shrimp ponds. Each pond maintains completely separate sensors, tests, health scores, and alerts.
         </p>
       </div>
 
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+      <div className="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-6 items-start">
         {/* Add / Edit Pond Form */}
         <form
           onSubmit={handleSubmit}
-          className="lg:col-span-5 p-5 bg-white border border-slate-200 rounded-lg space-y-4"
+          className="lg:col-span-5 p-3.5 sm:p-5 bg-white border border-slate-200 rounded-xl space-y-3.5 sm:space-y-4"
         >
-          <h2 className="text-base font-semibold text-[#102A43]">
+          <h2 className="text-sm sm:text-base font-semibold text-[#102A43]">
             {editingPondId ? `Edit Pond (${editingPondId})` : 'Add New Pond'}
           </h2>
 
@@ -139,7 +139,7 @@ export const PondManagementPage: React.FC = () => {
             />
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div className="grid grid-cols-2 gap-2.5 sm:gap-4">
             <div>
               <label htmlFor="pm-area" className="block text-xs font-medium text-slate-600 mb-1">
                 Pond Area (Acres)
@@ -213,9 +213,9 @@ export const PondManagementPage: React.FC = () => {
         </form>
 
         {/* Pond Directory */}
-        <div className="lg:col-span-7 bg-white border border-slate-200 rounded-lg overflow-hidden">
-          <div className="px-5 py-4 border-b border-slate-200 flex items-center justify-between">
-            <h2 className="text-base font-semibold text-[#102A43]">Configured Ponds</h2>
+        <div className="lg:col-span-7 bg-white border border-slate-200 rounded-xl overflow-hidden">
+          <div className="px-3.5 py-3 sm:px-5 sm:py-4 border-b border-slate-200 flex items-center justify-between">
+            <h2 className="text-sm sm:text-base font-semibold text-[#102A43]">Configured Ponds</h2>
             <span className="text-xs text-slate-500 tabular-nums">{state.ponds.length} total</span>
           </div>
 
@@ -226,7 +226,7 @@ export const PondManagementPage: React.FC = () => {
               return (
                 <div
                   key={pond.id}
-                  className={`p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4 ${
+                  className={`p-3 sm:p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3 sm:gap-4 ${
                     isSelected ? 'bg-slate-50' : 'bg-white'
                   }`}
                 >

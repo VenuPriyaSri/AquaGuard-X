@@ -29,12 +29,13 @@ const MORE_SUBPAGES: { route: PageRoute; label: string; icon: React.FC<{ classNa
 const PRIMARY_TABS: {
   route: Exclude<PageRoute, 'alert-calls' | 'alert-history' | 'pond-management' | 'ml-predictions' | 'settings' | 'range-configuration'>;
   label: string;
+  mobileLabel: string;
   icon: React.FC<{ className?: string }>;
 }[] = [
-  { route: 'home', label: 'Home', icon: Home },
-  { route: 'sensor-monitoring', label: 'Sensor Monitoring', icon: Activity },
-  { route: 'manual-testing', label: 'Manual Test Entry', icon: FlaskConical },
-  { route: 'pond-health', label: 'Pond Health', icon: HeartPulse },
+  { route: 'home', label: 'Home', mobileLabel: 'Home', icon: Home },
+  { route: 'sensor-monitoring', label: 'Sensor Monitoring', mobileLabel: 'Sensors', icon: Activity },
+  { route: 'manual-testing', label: 'Manual Test Entry', mobileLabel: 'Manual', icon: FlaskConical },
+  { route: 'pond-health', label: 'Pond Health', mobileLabel: 'Health', icon: HeartPulse },
 ];
 
 export const AppShell: React.FC<{ children: React.ReactNode }> = ({ children }) => {
@@ -73,16 +74,16 @@ export const AppShell: React.FC<{ children: React.ReactNode }> = ({ children }) 
   return (
     <div className="min-h-screen bg-white text-slate-800 flex flex-col">
       {/* Top Header */}
-      <header className="h-16 bg-white border-b border-slate-200 px-4 sm:px-6 sticky top-0 z-20">
-        <div className="max-w-6xl mx-auto h-full flex items-center justify-between gap-4">
-          <div className="flex items-center gap-4 min-w-0">
+      <header className="h-14 sm:h-16 bg-white border-b border-slate-200 px-3 sm:px-6 sticky top-0 z-20">
+        <div className="max-w-6xl mx-auto h-full flex items-center justify-between gap-2 sm:gap-4">
+          <div className="flex items-center gap-3 sm:gap-4 min-w-0">
             <BrandLogo variant="dark" />
             <span className="hidden md:inline-block text-sm font-medium text-slate-500 truncate pl-4 border-l border-slate-200">
               {state.settings.farmName}
             </span>
           </div>
 
-          <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
+          <div className="flex items-center gap-1 sm:gap-2 shrink-0">
             {/* Language Selection */}
             <select
               aria-label="Language selection"
@@ -93,7 +94,7 @@ export const AppShell: React.FC<{ children: React.ReactNode }> = ({ children }) 
                   language: e.target.value as AlertLanguage,
                 })
               }
-              className="h-9 px-2.5 bg-white border border-slate-300 rounded-md text-xs font-semibold text-[#102A43] focus:outline-none focus:ring-2 focus:ring-[#0D9488]"
+              className="h-8 sm:h-9 px-2 sm:px-2.5 bg-white border border-slate-300 rounded-md text-[11px] sm:text-xs font-semibold text-[#102A43] focus:outline-none focus:ring-2 focus:ring-[#0D9488]"
             >
               <option value="English">English</option>
               <option value="Telugu">Telugu</option>
@@ -109,18 +110,18 @@ export const AppShell: React.FC<{ children: React.ReactNode }> = ({ children }) 
                   setMoreOpen(false);
                 }}
                 aria-label="Notifications"
-                className="relative p-2.5 rounded-md text-slate-600 hover:text-[#102A43] hover:bg-slate-100 transition-colors"
+                className="relative p-2 sm:p-2.5 rounded-md text-slate-600 hover:text-[#102A43] hover:bg-slate-100 transition-colors"
               >
-                <Bell className="w-5 h-5" />
+                <Bell className="w-4 h-4 sm:w-5 sm:h-5" />
                 {criticalAlertCount > 0 && (
-                  <span className="absolute top-1.5 right-1.5 min-w-[16px] h-4 px-1 rounded-full bg-[#DC2626] text-white text-[10px] font-semibold flex items-center justify-center tabular-nums">
+                  <span className="absolute top-1 right-1 sm:top-1.5 sm:right-1.5 min-w-[15px] h-3.5 sm:h-4 px-1 rounded-full bg-[#DC2626] text-white text-[9px] sm:text-[10px] font-semibold flex items-center justify-center tabular-nums">
                     {criticalAlertCount}
                   </span>
                 )}
               </button>
 
               {notifOpen && (
-                <div className="absolute right-0 mt-2 w-80 max-w-[90vw] bg-white border border-slate-200 rounded-lg shadow-lg z-40">
+                <div className="absolute right-0 mt-2 w-[calc(100vw-1.5rem)] sm:w-80 max-w-xs sm:max-w-none bg-white border border-slate-200 rounded-lg shadow-lg z-40">
                   <div className="px-4 py-3 border-b border-slate-100 flex items-center justify-between">
                     <span className="text-sm font-semibold text-[#102A43]">Recent Alerts</span>
                     <button
@@ -169,13 +170,13 @@ export const AppShell: React.FC<{ children: React.ReactNode }> = ({ children }) 
               type="button"
               onClick={() => navigateTo('settings')}
               aria-label="Settings"
-              className={`p-2.5 rounded-md transition-colors ${
+              className={`p-2 sm:p-2.5 rounded-md transition-colors ${
                 currentPage === 'settings'
                   ? 'text-[#0D9488] bg-slate-100'
                   : 'text-slate-600 hover:text-[#102A43] hover:bg-slate-100'
               }`}
             >
-              <Settings className="w-5 h-5" />
+              <Settings className="w-4 h-4 sm:w-5 sm:h-5" />
             </button>
           </div>
         </div>
@@ -227,19 +228,19 @@ export const AppShell: React.FC<{ children: React.ReactNode }> = ({ children }) 
       )}
 
       {/* Main Page Content with bottom clearance for fixed bottom bar */}
-      <main className="flex-1 bg-white pb-24">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-6">{children}</div>
+      <main className="flex-1 bg-white pb-20 sm:pb-24">
+        <div className="max-w-6xl mx-auto px-3 sm:px-6 lg:px-8 py-4 sm:py-6">{children}</div>
       </main>
 
       {/* Fixed Bottom Navigation Bar */}
-      <div ref={moreRef} className="fixed bottom-0 inset-x-0 z-30 bg-white border-t border-slate-200">
+      <div ref={moreRef} className="fixed bottom-0 inset-x-0 z-30 bg-white border-t border-slate-200 pb-[env(safe-area-inset-bottom)]">
         <div className="relative max-w-6xl mx-auto">
           {/* Vertical More Submenu positioned directly ABOVE the bottom navigation bar */}
           {moreOpen && (
             <div
               role="menu"
               aria-label="More Navigation Options"
-              className="absolute bottom-full right-2 mb-2 w-64 bg-white border border-slate-200 rounded-lg shadow-lg py-1.5 z-40"
+              className="absolute bottom-full right-2 mb-2 w-56 sm:w-64 bg-white border border-slate-200 rounded-lg shadow-lg py-1 sm:py-1.5 z-40"
             >
               {MORE_SUBPAGES.map((item) => {
                 const Icon = item.icon;
@@ -264,7 +265,7 @@ export const AppShell: React.FC<{ children: React.ReactNode }> = ({ children }) 
             </div>
           )}
 
-          <nav aria-label="Bottom Navigation" className="grid grid-cols-5 h-[68px]">
+          <nav aria-label="Bottom Navigation" className="grid grid-cols-5 h-[60px] sm:h-[68px]">
           {PRIMARY_TABS.map((tab) => {
             const Icon = tab.icon;
             const isActive = currentPage === tab.route;
@@ -274,7 +275,7 @@ export const AppShell: React.FC<{ children: React.ReactNode }> = ({ children }) 
                 type="button"
                 onClick={() => navigateTo(tab.route)}
                 aria-current={isActive ? 'page' : undefined}
-                className={`relative flex flex-col items-center justify-center gap-1 px-1 min-h-[44px] transition-colors ${
+                className={`relative flex flex-col items-center justify-center gap-0.5 sm:gap-1 px-1 min-h-[44px] transition-colors ${
                   isActive
                     ? 'text-[#0D9488] font-semibold'
                     : 'text-[#102A43]/70 hover:text-[#102A43] font-medium'
@@ -283,12 +284,13 @@ export const AppShell: React.FC<{ children: React.ReactNode }> = ({ children }) 
                 {isActive && (
                   <span
                     aria-hidden="true"
-                    className="absolute top-0 inset-x-4 sm:inset-x-8 h-0.5 bg-[#0D9488] rounded-b"
+                    className="absolute top-0 inset-x-3 sm:inset-x-8 h-0.5 bg-[#0D9488] rounded-b"
                   />
                 )}
-                <Icon className={`w-5 h-5 shrink-0 ${isActive ? 'text-[#0D9488]' : 'text-[#102A43]/75'}`} />
-                <span className="text-[11px] sm:text-xs leading-tight text-center line-clamp-1">
-                  {tab.label}
+                <Icon className={`w-4 h-4 sm:w-5 sm:h-5 shrink-0 ${isActive ? 'text-[#0D9488]' : 'text-[#102A43]/75'}`} />
+                <span className="text-[10px] sm:text-xs leading-tight text-center">
+                  <span className="sm:hidden">{tab.mobileLabel}</span>
+                  <span className="hidden sm:inline">{tab.label}</span>
                 </span>
               </button>
             );
@@ -300,7 +302,7 @@ export const AppShell: React.FC<{ children: React.ReactNode }> = ({ children }) 
             onClick={() => setMoreOpen((prev) => !prev)}
             aria-expanded={moreOpen}
             aria-haspopup="menu"
-            className={`relative flex flex-col items-center justify-center gap-1 px-1 min-h-[44px] transition-colors ${
+            className={`relative flex flex-col items-center justify-center gap-0.5 sm:gap-1 px-1 min-h-[44px] transition-colors ${
               moreOpen || isMoreChildActive
                 ? 'text-[#0D9488] font-semibold'
                 : 'text-[#102A43]/70 hover:text-[#102A43] font-medium'
@@ -309,15 +311,15 @@ export const AppShell: React.FC<{ children: React.ReactNode }> = ({ children }) 
             {(moreOpen || isMoreChildActive) && (
               <span
                 aria-hidden="true"
-                className="absolute top-0 inset-x-4 sm:inset-x-8 h-0.5 bg-[#0D9488] rounded-b"
+                className="absolute top-0 inset-x-3 sm:inset-x-8 h-0.5 bg-[#0D9488] rounded-b"
               />
             )}
             <MoreHorizontal
-              className={`w-5 h-5 shrink-0 ${
+              className={`w-4 h-4 sm:w-5 sm:h-5 shrink-0 ${
                 moreOpen || isMoreChildActive ? 'text-[#0D9488]' : 'text-[#102A43]/75'
               }`}
             />
-            <span className="text-[11px] sm:text-xs leading-tight text-center">More</span>
+            <span className="text-[10px] sm:text-xs leading-tight text-center">More</span>
           </button>
           </nav>
         </div>
